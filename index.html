@@ -31,7 +31,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
-  <title>4-Letter Relationship Preference Snapshot | DopaBrain</title>
+  <title>4글자 관계 선호 스냅샷 | DopaBrain</title>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebApplication","name":"4-Letter Relationship Preference Snapshot","applicationCategory":"LifestyleApplication","description":"A 12-question author-created reflection on four relationship-preference axes. It is not an official MBTI assessment or compatibility score.","url":"https://dopabrain.com/mbti-love/","operatingSystem":"All","inLanguage":["ko","en","zh","hi","ru","ja","es","pt","id","tr","de","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}
   </script>
@@ -41,7 +41,7 @@
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-ad-serving="suspended-invalid-traffic-2026-09-03">
-  <a class="skip-link" href="#main-content" data-i18n="app.skipLink">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="app.skipLink">본문으로 건너뛰기</a>
   <div id="app-loader" role="status" aria-live="polite" style="position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:#150b19;color:#fff7fb;font-weight:800">DopaBrain</div>
   <header class="topbar">
     <a class="brand" href="/portal/">DopaBrain</a>
@@ -59,35 +59,35 @@
   </header>
   <main id="main-content" class="shell">
     <section id="intro-screen" class="screen active dx-intro">
-      <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/love/mbti-love.svg" alt="" width="240" height="180"></div><p class="eyebrow" data-i18n="intro.eyebrow">12-choice reflection</p>
-      <h1 data-i18n="intro.title">How do you tend to connect?</h1>
-      <p class="lede" data-i18n="intro.sub">Choose what feels closer in everyday relationship situations. There are no right answers.</p>
-      <div class="notice"><strong data-i18n="intro.boundaryTitle">A preference snapshot, not compatibility</strong><p data-i18n="intro.boundary">This author-created activity is not an official MBTI® assessment. It cannot predict relationship success or another person’s intentions.</p></div>
-      <button id="btn-start" class="primary" type="button" data-i18n="intro.start">Start the reflection</button>
-      <p class="fine" data-i18n="intro.meta">About 2 minutes · 12 choices</p>
-      <details class="method"><summary data-i18n="intro.methodTitle">How the four letters are chosen</summary><p data-i18n="intro.method">Each answer adds one point to one letter on its shown axis. The higher letter is displayed; a tie uses your first answer on that axis.</p></details>
+      <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/love/mbti-love.svg" alt="" width="240" height="180"></div><p class="eyebrow" data-i18n="intro.eyebrow">12개 선택 성찰</p>
+      <h1 data-i18n="intro.title">나는 관계에서 어떻게 연결되는 편일까?</h1>
+      <p class="lede" data-i18n="intro.sub">일상적인 관계 상황에서 더 가까운 답을 고르세요. 정답은 없습니다.</p>
+      <div class="notice"><strong data-i18n="intro.boundaryTitle">궁합이 아닌 선호 스냅샷</strong><p data-i18n="intro.boundary">직접 만든 성찰 활동이며 공식 MBTI® 검사가 아닙니다. 관계의 성공이나 상대의 의도를 예측할 수 없습니다.</p></div>
+      <button id="btn-start" class="primary" type="button" data-i18n="intro.start">성찰 시작하기</button>
+      <p class="fine" data-i18n="intro.meta">약 2분 · 12개 선택</p>
+      <details class="method"><summary data-i18n="intro.methodTitle">4글자를 고르는 방식</summary><p data-i18n="intro.method">각 답은 표시된 축의 한 글자에 1점을 더합니다. 더 높은 글자를 보여주며, 동점이면 그 축에서 처음 고른 답을 사용합니다.</p></details>
     </section>
     <section id="question-screen" class="screen" aria-live="polite">
-      <div class="progress-row"><span id="progress-text">1 / 12</span><span data-i18n="question.choose">Choose one</span></div>
+      <div class="progress-row"><span id="progress-text">1 / 12</span><span data-i18n="question.choose">하나를 선택하세요</span></div>
       <div class="progress-track"><div id="progress-fill"></div></div>
       <article class="question-card"><h2 id="q-text"></h2><div id="q-options" class="options"></div></article>
     </section>
     <section id="result-screen" class="screen" aria-live="polite">
-      <p class="eyebrow" data-i18n="result.eyebrow">Your answer snapshot</p>
+      <p class="eyebrow" data-i18n="result.eyebrow">내 답변 스냅샷</p>
       <div class="result-code" id="r-type">----</div>
-      <p class="lede" data-i18n="result.summary">These letters are shorthand for the choices you made today.</p>
+      <p class="lede" data-i18n="result.summary">이 글자들은 오늘 고른 답을 간단히 표시한 것입니다.</p>
       <div id="axis-list" class="axis-list"></div>
-      <div class="notice"><strong data-i18n="result.boundaryTitle">Keep the label lightly</strong><p data-i18n="result.boundary">It does not establish your personality or compatibility. Preferences can change by person and situation.</p></div>
-      <a id="next-action" class="primary link-button" href="/mbti-love/deck.html?lang=ko&amp;source=mbti_love_result" data-i18n="result.nextAction">Turn this into a real conversation</a>
-      <div class="actions"><button id="share-page" class="secondary" type="button" data-i18n="actions.share">Share this activity</button><button id="btn-retry" class="secondary" type="button" data-i18n="actions.retry">Try again</button></div>
+      <div class="notice"><strong data-i18n="result.boundaryTitle">라벨은 가볍게 보세요</strong><p data-i18n="result.boundary">성격이나 궁합을 확정하지 않습니다. 선호는 사람과 상황에 따라 달라질 수 있습니다.</p></div>
+      <a id="next-action" class="primary link-button" href="/mbti-love/deck.html?lang=ko&amp;source=mbti_love_result" data-i18n="result.nextAction">실제 대화로 이어가기</a>
+      <div class="actions"><button id="share-page" class="secondary" type="button" data-i18n="actions.share">이 활동 공유하기</button><button id="btn-retry" class="secondary" type="button" data-i18n="actions.retry">다시 해보기</button></div>
       <p id="share-status" class="status" role="status"></p>
-      <nav class="related" aria-label="Related reflections"><h3 data-i18n="result.relatedTitle">Two related reflections</h3><div class="related-grid">
-        <a href="/attachment-style/" data-related-slug="attachment-style"><span aria-hidden="true">⌁</span><strong data-i18n="related.attachmentStyle">Attachment reflection</strong></a>
-        <a href="/love-language/" data-related-slug="love-language"><span aria-hidden="true">✉</span><strong data-i18n="related.loveLanguage">Love-language reflection</strong></a>
+      <nav class="related" aria-label="Related reflections"><h3 data-i18n="result.relatedTitle">관련 성찰 두 가지</h3><div class="related-grid">
+        <a href="/attachment-style/" data-related-slug="attachment-style"><span aria-hidden="true">⌁</span><strong data-i18n="related.attachmentStyle">애착 성찰</strong></a>
+        <a href="/love-language/" data-related-slug="love-language"><span aria-hidden="true">✉</span><strong data-i18n="related.loveLanguage">사랑의 언어 성찰</strong></a>
       </div></nav>
     </section>
   </main>
-  <footer><a href="/portal/" data-i18n="app.backHome">Back to DopaBrain</a></footer>
+  <footer><a href="/portal/" data-i18n="app.backHome">DopaBrain으로 돌아가기</a></footer>
   <script src="js/i18n.js"></script><script src="js/data.js"></script><script src="js/app.js"></script>
   <script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
     <script src="/portal/js/viral-challenge-bar.js" defer></script>
