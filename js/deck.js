@@ -526,9 +526,8 @@
     if (source !== 'direct') url.searchParams.set('source', source);
     if (mbti) url.searchParams.set('mbti', mbti);
     window.history.replaceState({}, '', url.pathname + '?' + url.searchParams.toString());
-    const alternate = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
     const og = document.querySelector('meta[property="og:url"]');
-    if (alternate && og) og.content = alternate.href;
+    if (og) og.content = `https://dopabrain.com/mbti-love/deck.html?lang=${lang}`;
   }
 
   function updateTestLinks() {

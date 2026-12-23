@@ -111,5 +111,10 @@
     "text": "12 seçimli şeffaf ilişki tercihi değerlendirmesi:",
     "success": "Paylaşıldı veya kopyalandı.",
     "failure": "Bu tarayıcıda paylaşım kullanılamıyor."
+  },
+  "help": {
+    "title": "Bunu biriyle birlikte kullanmak",
+    "p1": "On iki seçimi ayrı ayrı yapın, harflere bakmadan önce yanıtları değiş tokuş edin. Ayrıştığınız bir soru seçip nedenini gösteren yakın tarihli bir anı anlatın. Örnek çoğu zaman etiketten daha faydalıdır.",
+    "p2": "Sonunda pratik bir soru sorun: kötü haberi nasıl duymak istersiniz ya da bir buluşmanın ne kadarı planlanmalı? Daha çok konuşmak isterseniz bu sitedeki çift sohbet kartları buradan devam eder."
   }
 }

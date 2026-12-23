@@ -111,5 +111,10 @@
     "text": "Refleksi transparan 12 pilihan tentang preferensi hubungan:",
     "success": "Dibagikan atau disalin.",
     "failure": "Berbagi tidak tersedia di browser ini."
+  },
+  "help": {
+    "title": "Cara memakainya bersama orang lain",
+    "p1": "Kerjakan dua belas pilihan secara terpisah, lalu tukar jawaban sebelum melihat hurufnya. Pilih satu pertanyaan yang jawabannya berbeda dan ceritakan kejadian baru-baru ini yang menjelaskan alasannya. Contohnya biasanya lebih berguna daripada labelnya.",
+    "p2": "Akhiri dengan satu pertanyaan praktis, misalnya bagaimana masing-masing ingin mendengar kabar buruk atau seberapa banyak kencan perlu direncanakan. Ingin lanjut? Coba kartu obrolan pasangan di situs ini."
   }
 }

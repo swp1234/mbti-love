@@ -111,5 +111,10 @@
     "text": "Une réflexion transparente en 12 choix sur les préférences relationnelles :",
     "success": "Partagé ou copié.",
     "failure": "Le partage n’est pas disponible dans ce navigateur."
+  },
+  "help": {
+    "title": "L’utiliser à deux",
+    "p1": "Faites les douze choix séparément, puis échangez vos réponses avant de regarder les lettres. Prenez une question où vous différez et racontez chacun un moment récent qui l’explique. L’exemple aide souvent plus que l’étiquette.",
+    "p2": "Terminez par une question pratique : comment préférez-vous apprendre une mauvaise nouvelle, quelle part d’un rendez-vous faut-il prévoir ? Pour continuer, essayez les cartes de conversation pour couples de ce site."
   }
 }

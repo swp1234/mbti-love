@@ -111,5 +111,10 @@
     "text": "Una reflexión transparente de 12 elecciones sobre preferencias de relación:",
     "success": "Compartido o copiado.",
     "failure": "No se puede compartir en este navegador."
+  },
+  "help": {
+    "title": "Cómo usarlo con otra persona",
+    "p1": "Haced las doce elecciones por separado e intercambiad respuestas antes de mirar las letras. Elegid una pregunta en la que no coincidís y contad un momento reciente que lo explique. El ejemplo suele servir más que la etiqueta.",
+    "p2": "Terminad con una pregunta práctica: cómo preferís recibir malas noticias o cuánto debe planearse una cita. Si queréis seguir hablando, las cartas de conversación para parejas de este sitio continúan desde aquí."
   }
 }

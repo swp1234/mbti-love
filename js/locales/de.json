@@ -111,5 +111,10 @@
     "text": "Eine transparente Reflexion über Beziehungspräferenzen mit 12 Entscheidungen:",
     "success": "Geteilt oder kopiert.",
     "failure": "Teilen ist in diesem Browser nicht verfügbar."
+  },
+  "help": {
+    "title": "Zu zweit damit arbeiten",
+    "p1": "Trefft die zwölf Entscheidungen getrennt und tauscht die Antworten, bevor ihr auf die Buchstaben schaut. Wählt eine Frage mit unterschiedlichen Antworten und erzählt jeweils ein aktuelles Beispiel dazu. Das hilft meist mehr als das Etikett.",
+    "p2": "Stellt am Ende eine praktische Frage: Wie möchtet ihr schlechte Nachrichten hören, wie viel Planung braucht ein Date? Wenn ihr weiterreden wollt, schließen die Gesprächskarten für Paare auf dieser Seite hier an."
   }
 }

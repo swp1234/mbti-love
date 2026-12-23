@@ -111,5 +111,10 @@
     "text": "Uma reflexão transparente de 12 escolhas sobre preferências de relacionamento:",
     "success": "Compartilhado ou copiado.",
     "failure": "O compartilhamento não está disponível neste navegador."
+  },
+  "help": {
+    "title": "Como usar com outra pessoa",
+    "p1": "Façam as doze escolhas separadamente e troquem as respostas antes de ver as letras. Escolham uma pergunta em que divergiram e contem um momento recente que explique o motivo. O exemplo costuma ajudar mais que o rótulo.",
+    "p2": "Terminem com uma pergunta prática: como cada um prefere receber más notícias ou quanto de um encontro deve ser planejado. Para conversar mais, usem as cartas de conversa para casais deste site."
   }
 }

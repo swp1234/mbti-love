@@ -111,5 +111,10 @@
     "text": "A transparent 12-choice relationship-preference reflection:",
     "success": "Shared or copied.",
     "failure": "Sharing is unavailable in this browser."
+  },
+  "help": {
+    "title": "Using the snapshot with someone else",
+    "p1": "Do the twelve choices separately, then swap answers before you look at the letters. Pick one question where you differed and each describe a recent moment that shows why. The example is usually more useful than the label.",
+    "p2": "Ask one practical question at the end, such as how you each like to hear bad news or how much of a date should be planned. If you want more to talk about, the couple conversation cards on this site continue from here."
   }
 }
