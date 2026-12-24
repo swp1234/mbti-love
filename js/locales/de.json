@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Beziehungspräferenzen in 4 Buchstaben | DopaBrain",
-    "description": "Transparente Reflexion mit 12 Entscheidungen. Kein offizieller MBTI-Test und kein Kompatibilitätswert.",
+    "title": "MBTI-Liebesstil-Test | DopaBrain",
+    "description": "12 alltägliche Entscheidungen zeigen, wie du Liebe gibst. Vergleiche danach mit den vier Buchstaben deines Lieblingsmenschen.",
     "skipLink": "Zum Inhalt springen",
     "backHome": "Zurück zu DopaBrain"
   },
@@ -11,7 +11,7 @@
     "sub": "Wähle, was dir in alltäglichen Beziehungssituationen näher kommt. Es gibt kein Richtig oder Falsch.",
     "boundaryTitle": "Präferenzen statt Kompatibilität",
     "boundary": "Diese selbst erstellte Aktivität ist kein offizieller MBTI®-Test. Sie sagt weder Beziehungserfolg noch Absichten anderer voraus.",
-    "start": "Reflexion starten",
+    "start": "Test starten",
     "meta": "Etwa 2 Minuten · 12 Entscheidungen",
     "methodTitle": "So entstehen die vier Buchstaben",
     "method": "Jede Antwort gibt einem Buchstaben der gezeigten Achse einen Punkt. Der höhere wird angezeigt; bei Gleichstand gilt deine erste Antwort auf dieser Achse."
@@ -66,7 +66,7 @@
     "relatedTitle": "Zwei verwandte Reflexionen"
   },
   "actions": {
-    "share": "Aktivität teilen",
+    "share": "Test verschicken",
     "retry": "Noch einmal"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "Eine transparente Reflexion über Beziehungspräferenzen mit 12 Entscheidungen:",
+    "text": "MBTI-Liebesstil-Test: 12 alltägliche Entscheidungen, dann zu zweit vergleichen.",
     "success": "Geteilt oder kopiert.",
     "failure": "Teilen ist in diesem Browser nicht verfügbar."
   },
@@ -116,5 +116,71 @@
     "title": "Zu zweit damit arbeiten",
     "p1": "Trefft die zwölf Entscheidungen getrennt und tauscht die Antworten, bevor ihr auf die Buchstaben schaut. Wählt eine Frage mit unterschiedlichen Antworten und erzählt jeweils ein aktuelles Beispiel dazu. Das hilft meist mehr als das Etikett.",
     "p2": "Stellt am Ende eine praktische Frage: Wie möchtet ihr schlechte Nachrichten hören, wie viel Planung braucht ein Date? Wenn ihr weiterreden wollt, schließen die Gesprächskarten für Paare auf dieser Seite hier an."
+  },
+  "v2": {
+    "title": "MBTI-Liebesstil-Test",
+    "sub": "12 alltägliche Entscheidungen zeigen, wie du Liebe gibst. Vergleiche danach mit den vier Buchstaben deines Lieblingsmenschen.",
+    "know": "Ich kenne meine vier Buchstaben schon",
+    "show": "Meinen Liebesstil zeigen",
+    "back": "Vorherige Frage",
+    "letters": "Deine vier Buchstaben",
+    "how": "So zeigt es sich in der Liebe",
+    "pair": "Zu zweit vergleichen",
+    "lead": "Wähle die vier Buchstaben der anderen Person. Deine Auswahl verlässt diese Seite nicht.",
+    "score": "{n} von 4 Buchstaben gleich",
+    "save": "Als Bild speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen",
+    "next": "Probier als Nächstes",
+    "styles": {
+      "SF": {
+        "name": "Warme Fürsorge",
+        "text": "Du zeigst Liebe im Kleinen: ein Essen, eine Nachricht, dich an Lieblingsdinge erinnern."
+      },
+      "ST": {
+        "name": "Verlässliche Hilfe",
+        "text": "Du zeigst Liebe, indem du Kaputtes reparierst, pünktlich bist und Versprechen hältst."
+      },
+      "NF": {
+        "name": "Tiefe Gespräche",
+        "text": "Du zeigst Liebe, indem du fragst, zuhörst und sagst, was dir die Beziehung bedeutet."
+      },
+      "NT": {
+        "name": "Ehrliche Ideen",
+        "text": "Du zeigst Liebe, indem du mitdenkst: Probleme zusammen lösen und Neues planen."
+      }
+    },
+    "letter": {
+      "E": "Du sprichst Liebe laut aus. Schweigen kann dir länger vorkommen, als es ist.",
+      "I": "Du brauchst Zeit allein, um zu wissen, was du fühlst. Ein kurzes „Lass mich nachdenken“ beruhigt die andere Person.",
+      "S": "Du achtest auf Taten. Ein gehaltenes Versprechen sagt dir mehr als eine große Rede.",
+      "N": "Du suchst Bedeutung. Du sprichst gern darüber, wohin ihr zwei geht.",
+      "T": "Im Streit suchst du zuerst die Lösung. Frag einmal, ob Rat oder Trost gewünscht ist.",
+      "F": "Im Streit suchst du zuerst das Gefühl. Sag auch klar, was sich ändern soll.",
+      "J": "Du fühlst dich geliebt, wenn ein Treffen geplant und eingehalten wird. Kurzfristige Änderungen kosten dich Kraft.",
+      "P": "Du fühlst dich geliebt, wenn Platz für Überraschungen bleibt. Ein voller Kalender engt dich ein."
+    },
+    "same": {
+      "EI": "Ihr braucht ähnlich viel Gespräch und Ruhe.",
+      "SN": "Euch fallen dieselben Zeichen von Liebe auf.",
+      "TF": "Ihr geht einen Streit in derselben Reihenfolge an.",
+      "JP": "Ihr seid euch einig, wie fest ein Plan sein soll."
+    },
+    "differ": {
+      "EI": "Eine Person will sofort reden, die andere braucht eine Pause. Vereinbart, wann ihr weiterredet.",
+      "SN": "Eine Person achtet auf Taten, die andere auf Worte und Bedeutung. Nennt je etwas, wodurch ihr euch diese Woche geliebt gefühlt habt.",
+      "TF": "Eine Person bietet Lösungen, die andere möchte Trost. Fragt zuerst: „Rat oder Umarmung?“",
+      "JP": "Eine Person will einen Plan, die andere Freiheit. Legt den Tag gemeinsam fest und lasst den Rest offen."
+    },
+    "tests": {
+      "city": {
+        "name": "MBTI-Stadt-Test",
+        "line": "Welche Stadt passt zu deinem MBTI?"
+      },
+      "attachment": {
+        "name": "Bindungsstil",
+        "line": "Bindungsstil-Test"
+      }
+    }
   }
 }

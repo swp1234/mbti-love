@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Préférences relationnelles en 4 lettres | DopaBrain",
-    "description": "Réflexion transparente en 12 choix. Ni test MBTI officiel ni score de compatibilité.",
+    "title": "Test MBTI du style amoureux | DopaBrain",
+    "description": "12 choix du quotidien montrent comment vous donnez de l’amour. Comparez ensuite avec les quatre lettres de votre partenaire.",
     "skipLink": "Aller au contenu",
     "backHome": "Retour à DopaBrain"
   },
@@ -11,7 +11,7 @@
     "sub": "Choisissez ce qui vous ressemble le plus dans des situations relationnelles courantes. Il n’y a pas de bonne réponse.",
     "boundaryTitle": "Des préférences, pas une compatibilité",
     "boundary": "Cette activité créée par l’auteur n’est pas un test MBTI® officiel. Elle ne prédit ni la réussite d’une relation ni les intentions d’autrui.",
-    "start": "Commencer la réflexion",
+    "start": "Commencer le test",
     "meta": "Environ 2 minutes · 12 choix",
     "methodTitle": "Comment les quatre lettres sont choisies",
     "method": "Chaque réponse ajoute un point à une lettre de l’axe affiché. La plus élevée apparaît ; en cas d’égalité, votre premier choix sur cet axe est utilisé."
@@ -66,7 +66,7 @@
     "relatedTitle": "Deux réflexions liées"
   },
   "actions": {
-    "share": "Partager cette activité",
+    "share": "Envoyer ce test",
     "retry": "Recommencer"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "Une réflexion transparente en 12 choix sur les préférences relationnelles :",
+    "text": "Test MBTI du style amoureux : 12 choix du quotidien, puis comparez à deux.",
     "success": "Partagé ou copié.",
     "failure": "Le partage n’est pas disponible dans ce navigateur."
   },
@@ -116,5 +116,71 @@
     "title": "L’utiliser à deux",
     "p1": "Faites les douze choix séparément, puis échangez vos réponses avant de regarder les lettres. Prenez une question où vous différez et racontez chacun un moment récent qui l’explique. L’exemple aide souvent plus que l’étiquette.",
     "p2": "Terminez par une question pratique : comment préférez-vous apprendre une mauvaise nouvelle, quelle part d’un rendez-vous faut-il prévoir ? Pour continuer, essayez les cartes de conversation pour couples de ce site."
+  },
+  "v2": {
+    "title": "Test MBTI du style amoureux",
+    "sub": "12 choix du quotidien montrent comment vous donnez de l’amour. Comparez ensuite avec les quatre lettres de votre partenaire.",
+    "know": "Je connais déjà mes quatre lettres",
+    "show": "Voir mon style amoureux",
+    "back": "Question précédente",
+    "letters": "Vos quatre lettres",
+    "how": "Ce que cela donne en amour",
+    "pair": "Comparez à deux",
+    "lead": "Choisissez ses quatre lettres. Rien de ce que vous choisissez ne quitte cette page.",
+    "score": "{n} lettres sur 4 en commun",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "Essayez ensuite",
+    "styles": {
+      "SF": {
+        "name": "Attention chaleureuse",
+        "text": "Vous montrez votre amour dans les petites choses : un repas, un message, se souvenir de ses goûts."
+      },
+      "ST": {
+        "name": "Soutien fiable",
+        "text": "Vous montrez votre amour en réparant, en étant à l’heure et en tenant vos promesses."
+      },
+      "NF": {
+        "name": "Grandes conversations",
+        "text": "Vous montrez votre amour en demandant, en écoutant et en disant ce que la relation représente."
+      },
+      "NT": {
+        "name": "Idées sincères",
+        "text": "Vous montrez votre amour en réfléchissant à deux : résoudre un problème, préparer du nouveau."
+      }
+    },
+    "letter": {
+      "E": "Vous dites l’amour à voix haute. Le silence de l’autre peut vous paraître plus long qu’il ne l’est.",
+      "I": "Vous avez besoin d’être au calme pour savoir ce que vous ressentez. Un court « laisse-moi réfléchir » rassure l’autre.",
+      "S": "Vous remarquez les actes. Une promesse tenue vous parle plus qu’un grand discours.",
+      "N": "Vous cherchez le sens. Vous aimez parler de là où vous allez ensemble.",
+      "T": "En cas de dispute, vous cherchez d’abord la solution. Demandez si l’autre veut un conseil ou du réconfort.",
+      "F": "En cas de dispute, vous cherchez d’abord l’émotion. Dites aussi clairement ce que vous voulez changer.",
+      "J": "Vous vous sentez aimé quand un rendez-vous est prévu et tenu. Les changements de dernière minute vous fatiguent.",
+      "P": "Vous vous sentez aimé quand il reste de la place pour la surprise. Un agenda plein peut vous serrer."
+    },
+    "same": {
+      "EI": "Vous avez besoin de parler et de calme à parts semblables.",
+      "SN": "Vous remarquez les mêmes signes d’amour.",
+      "TF": "Vous abordez une dispute dans le même ordre.",
+      "JP": "Vous êtes d’accord sur la précision d’un plan."
+    },
+    "differ": {
+      "EI": "L’un veut parler tout de suite, l’autre a besoin d’une pause. Convenez du moment où vous reprendrez.",
+      "SN": "L’un regarde les actes, l’autre les mots et le sens. Dites chacun une chose qui vous a fait vous sentir aimé cette semaine.",
+      "TF": "L’un propose une solution, l’autre veut du réconfort. Demandez d’abord : « conseil ou câlin ? »",
+      "JP": "L’un veut un plan, l’autre de la liberté. Fixez le jour ensemble et laissez le reste ouvert."
+    },
+    "tests": {
+      "city": {
+        "name": "Test Ville MBTI",
+        "line": "Quelle ville correspond à votre MBTI?"
+      },
+      "attachment": {
+        "name": "Style d'Attachement",
+        "line": "Test de style d'attachement"
+      }
+    }
   }
 }

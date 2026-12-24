@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "4 harfli ilişki tercihi özeti | DopaBrain",
-    "description": "12 seçimli şeffaf ilişki tercihi değerlendirmesi. Resmî MBTI testi veya uyum puanı değildir.",
+    "title": "MBTI aşk tarzı testi | DopaBrain",
+    "description": "Günlük 12 seçim, sevgiyi nasıl gösterdiğini ortaya koyar. Sonra partnerinin dört harfiyle karşılaştır.",
     "skipLink": "Ana içeriğe geç",
     "backHome": "DopaBrain’e dön"
   },
@@ -11,7 +11,7 @@
     "sub": "Gündelik ilişki durumlarında size daha yakın olanı seçin. Doğru cevap yoktur.",
     "boundaryTitle": "Uyum değil, tercih özeti",
     "boundary": "Bu yazar yapımı etkinlik resmî bir MBTI® değerlendirmesi değildir. İlişki başarısını veya başkasının niyetini öngöremez.",
-    "start": "Değerlendirmeyi başlat",
+    "start": "Teste başla",
     "meta": "Yaklaşık 2 dakika · 12 seçim",
     "methodTitle": "Dört harf nasıl seçilir",
     "method": "Her cevap gösterilen eksendeki bir harfe bir puan ekler. Yüksek olan gösterilir; eşitlikte o eksendeki ilk cevabınız kullanılır."
@@ -66,7 +66,7 @@
     "relatedTitle": "İlgili iki değerlendirme"
   },
   "actions": {
-    "share": "Bu etkinliği paylaş",
+    "share": "Bu testi gönder",
     "retry": "Tekrar dene"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "12 seçimli şeffaf ilişki tercihi değerlendirmesi:",
+    "text": "MBTI aşk tarzı testi: günlük 12 seçim yap, sonra partnerinle karşılaştır.",
     "success": "Paylaşıldı veya kopyalandı.",
     "failure": "Bu tarayıcıda paylaşım kullanılamıyor."
   },
@@ -116,5 +116,71 @@
     "title": "Bunu biriyle birlikte kullanmak",
     "p1": "On iki seçimi ayrı ayrı yapın, harflere bakmadan önce yanıtları değiş tokuş edin. Ayrıştığınız bir soru seçip nedenini gösteren yakın tarihli bir anı anlatın. Örnek çoğu zaman etiketten daha faydalıdır.",
     "p2": "Sonunda pratik bir soru sorun: kötü haberi nasıl duymak istersiniz ya da bir buluşmanın ne kadarı planlanmalı? Daha çok konuşmak isterseniz bu sitedeki çift sohbet kartları buradan devam eder."
+  },
+  "v2": {
+    "title": "MBTI aşk tarzı testi",
+    "sub": "Günlük 12 seçim, sevgiyi nasıl gösterdiğini ortaya koyar. Sonra partnerinin dört harfiyle karşılaştır.",
+    "know": "Dört harfimi zaten biliyorum",
+    "show": "Aşk tarzımı göster",
+    "back": "Önceki soru",
+    "letters": "Dört harfin",
+    "how": "Aşkta nasıl görünür",
+    "pair": "Partnerinle karşılaştır",
+    "lead": "Onun dört harfini seç. Seçtiklerin bu sayfadan çıkmaz.",
+    "score": "4 harften {n} tanesi ortak",
+    "save": "Resim olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tut.",
+    "close": "Kapat",
+    "next": "Sırada bunlardan biri olsun",
+    "styles": {
+      "SF": {
+        "name": "Sıcak ilgi",
+        "text": "Sevgini küçük günlük şeylerle gösterirsin: bir yemek, bir mesaj, neyi sevdiğini hatırlamak."
+      },
+      "ST": {
+        "name": "Güvenilir destek",
+        "text": "Sevgini bozulanı onararak, zamanında gelerek ve sözünü tutarak gösterirsin."
+      },
+      "NF": {
+        "name": "Derin sohbet",
+        "text": "Sevgini sorarak, dinleyerek ve ilişkinin sana ne ifade ettiğini söyleyerek gösterirsin."
+      },
+      "NT": {
+        "name": "Dürüst fikirler",
+        "text": "Sevgini birlikte düşünerek gösterirsin: sorun çözer, yeni bir şey planlarsınız."
+      }
+    },
+    "letter": {
+      "E": "Sevgini sesli söylersin. Karşındakinin sessizliği olduğundan uzun gelebilir.",
+      "I": "Ne hissettiğini anlamak için yalnız kalman gerekir. Kısa bir “biraz düşüneyim” onu rahatlatır.",
+      "S": "Ne yapıldığına bakarsın. Tutulan bir söz sana büyük bir konuşmadan çok şey anlatır.",
+      "N": "Anlam ararsın. İkinizin nereye gittiğini konuşmayı seversin.",
+      "T": "Kavgada önce çözüm ararsın. Öğüt mü teselli mi istediğini bir kez sor.",
+      "F": "Kavgada önce duyguya bakarsın. Neyin değişmesini istediğini de açıkça söyle.",
+      "J": "Buluşma planlanıp tutulunca sevildiğini hissedersin. Son dakika değişiklikleri seni yorar.",
+      "P": "Sürprize yer olunca sevildiğini hissedersin. Dolu bir takvim seni sıkabilir."
+    },
+    "same": {
+      "EI": "Sohbete ve sessizliğe ihtiyacınız benzer.",
+      "SN": "Aynı sevgi işaretlerini fark ediyorsunuz.",
+      "TF": "Kavgayı aynı sırayla ele alıyorsunuz.",
+      "JP": "Planın ne kadar kesin olacağı konusunda anlaşıyorsunuz."
+    },
+    "differ": {
+      "EI": "Biriniz hemen konuşmak, diğeriniz ara vermek istiyor. Ne zaman devam edeceğinizi kararlaştırın.",
+      "SN": "Biriniz davranışa, diğeriniz söze ve anlama bakıyor. Bu hafta sevildiğinizi hissettiren bir şeyi söyleyin.",
+      "TF": "Biriniz çözüm sunuyor, diğeriniz teselli istiyor. Önce sorun: “öğüt mü, sarılma mı?”",
+      "JP": "Biriniz plan, diğeriniz özgürlük istiyor. Günü birlikte belirleyin, gerisini açık bırakın."
+    },
+    "tests": {
+      "city": {
+        "name": "MBTI Şehir Testi",
+        "line": "Hangi şehir MBTI'ne uyuyor?"
+      },
+      "attachment": {
+        "name": "Bağlanma Stili",
+        "line": "Bağlanma stili testi"
+      }
+    }
   }
 }

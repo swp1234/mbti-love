@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="description" content="A transparent 12-question snapshot of relationship preferences, followed by practical conversation cards. Not an official MBTI assessment or compatibility score.">
-  <meta name="dateModified" content="2026-12-05">
+  <meta name="description" content="See how you tend to show love in 12 everyday choices, then compare your four letters with your partner's. Not an official MBTI assessment or compatibility score.">
+  <meta name="dateModified" content="2026-12-25">
   <meta name="theme-color" content="#FCE4E8">
-  <meta property="og:title" content="4-Letter Relationship Preference Snapshot | DopaBrain">
-  <meta property="og:description" content="Reflect on four relationship-preference axes with 12 choices. No compatibility percentage or diagnosis.">
+  <meta property="og:title" content="MBTI Love Style Test: 12 Everyday Choices | DopaBrain">
+  <meta property="og:description" content="12 everyday choices show how you tend to give love. Compare with your partner's four letters. No compatibility percentage.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dopabrain.com/mbti-love/">
   <meta property="og:image" content="https://dopabrain.com/mbti-love/og-image.jpg">
@@ -19,10 +19,10 @@
   <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
-  <title>4-Letter Relationship Preference Snapshot | DopaBrain</title>
+  <link rel="stylesheet" href="css/style.css?v=20261225">
+  <title>MBTI Love Style Test: 12 Everyday Choices | DopaBrain</title>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"4-Letter Relationship Preference Snapshot","applicationCategory":"LifestyleApplication","description":"A 12-question author-created reflection on four relationship-preference axes. It is not an official MBTI assessment or compatibility score.","url":"https://dopabrain.com/mbti-love/","operatingSystem":"All","inLanguage":["ko","en","zh","hi","ru","ja","es","pt","id","tr","de","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}
+  {"@context":"https://schema.org","@type":"WebApplication","name":"MBTI Love Style Test","applicationCategory":"LifestyleApplication","description":"A 12-question author-created reflection on four relationship-preference axes. It is not an official MBTI assessment or compatibility score.","url":"https://dopabrain.com/mbti-love/","operatingSystem":"All","inLanguage":["ko","en","zh","hi","ru","ja","es","pt","id","tr","de","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
@@ -50,38 +50,59 @@
   </header>
   <main id="main-content" class="shell">
     <section id="intro-screen" class="screen active dx-intro">
-      <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/love/mbti-love.svg" alt="" width="240" height="180"></div><p class="eyebrow" data-i18n="intro.eyebrow">12-choice reflection</p>
-      <h1 data-i18n="intro.title">How do you tend to connect?</h1>
-      <p class="lede" data-i18n="intro.sub">Choose what feels closer in everyday relationship situations. There are no right answers.</p>
-      <div class="notice"><strong data-i18n="intro.boundaryTitle">A preference snapshot, not compatibility</strong><p data-i18n="intro.boundary">This author-created activity is not an official MBTI® assessment. It cannot predict relationship success or another person’s intentions.</p></div>
-      <button id="btn-start" class="primary" type="button" data-i18n="intro.start">Start the reflection</button>
+      <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/love/mbti-love.svg" alt="" width="240" height="180"></div>
+      <h1 data-i18n="v2.title">MBTI love style test</h1>
+      <p class="lede" data-i18n="v2.sub">12 everyday choices show how you tend to give love. Then compare with your partner's four letters.</p>
+      <button id="btn-start" class="primary" type="button" data-i18n="intro.start">Start the test</button>
       <p class="fine" data-i18n="intro.meta">About 2 minutes · 12 choices</p>
+      <button id="know-btn" class="secondary wide" type="button" aria-expanded="false" aria-controls="know-panel" data-i18n="v2.know">I already know my four letters</button>
+      <div id="know-panel" class="card" hidden>
+        <div id="know-letters" class="letters" role="group" aria-label="Four letters"></div>
+        <button id="know-go" class="primary" type="button" disabled data-i18n="v2.show">Show my love style</button>
+      </div>
+      <div class="notice"><strong data-i18n="intro.boundaryTitle">A preference snapshot, not compatibility</strong><p data-i18n="intro.boundary">This author-created activity is not an official MBTI® assessment. It cannot predict relationship success or another person’s intentions.</p></div>
       <details class="method" open><summary data-i18n="intro.methodTitle">How the four letters are chosen</summary><p data-i18n="intro.method">Each answer adds one point to one letter on its shown axis. The higher letter is displayed; a tie uses your first answer on that axis.</p></details>
     <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">Using the snapshot with someone else</h2><p data-i18n="help.p1">Do the twelve choices separately, then swap answers before you look at the letters. Pick one question where you differed and each describe a recent moment that shows why. The example is usually more useful than the label.</p><p data-i18n="help.p2">Ask one practical question at the end, such as how you each like to hear bad news or how much of a date should be planned. If you want more to talk about, the couple conversation cards on this site continue from here.</p></section>
 </section>
     <section id="question-screen" class="screen" aria-live="polite">
-      <div class="progress-row"><span id="progress-text">1 / 12</span><span data-i18n="question.choose">Choose one</span></div>
+      <div class="progress-row"><button id="back-btn" class="back" type="button"><span aria-hidden="true">←</span> <span data-i18n="v2.back">Previous question</span></button><span id="progress-text">1 / 12</span></div>
       <div class="progress-track"><div id="progress-fill"></div></div>
       <article class="question-card"><h2 id="q-text"></h2><div id="q-options" class="options"></div></article>
     </section>
-    <section id="result-screen" class="screen" aria-live="polite">
-      <p class="eyebrow" data-i18n="result.eyebrow">Your answer snapshot</p>
-      <div class="result-code" id="r-type">----</div>
-      <p class="lede" data-i18n="result.summary">These letters are shorthand for the choices you made today.</p>
-      <div id="axis-list" class="axis-list"></div>
+    <section id="result-screen" class="screen">
+      <article class="card letter">
+        <div id="style-picture" class="style-picture" aria-hidden="true"></div>
+        <p class="letter-code"><span data-i18n="v2.letters">Your four letters</span> <strong id="r-type">----</strong></p>
+        <h2 id="style-name" class="style-name"></h2>
+        <p id="style-text" class="style-text"></p>
+        <div class="actions"><button id="share-page" class="primary" type="button" data-i18n="actions.share">Send this test</button><button id="save-card" class="secondary" type="button" data-i18n="v2.save">Save as a picture</button></div>
+        <p id="share-status" class="status" role="status"></p>
+      </article>
+      <section class="card">
+        <h2 data-i18n="v2.how">How it shows in love</h2>
+        <div id="axis-list" class="axis-list"></div>
+      </section>
+      <section class="card">
+        <h2 id="pair-title" data-i18n="v2.pair">Compare with your partner</h2>
+        <p data-i18n="v2.lead">Choose their four letters. Nothing you choose leaves this page.</p>
+        <div id="pair-letters" class="letters" role="group" aria-labelledby="pair-title"></div>
+        <div id="pair-result" aria-live="polite"></div>
+        <a id="next-action" class="primary link-button" href="/mbti-love/deck.html?lang=ko&amp;source=mbti_love_result" data-i18n="result.nextAction">Turn this into a real conversation</a>
+      </section>
+      <nav class="related" aria-labelledby="related-title"><h2 id="related-title" data-i18n="v2.next">Try one of these next</h2>
+        <a class="related-main" href="/mbti-city/" data-related-slug="mbti-city"><img src="/portal/img/domains/love/mbti-city.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="v2.tests.city.name">MBTI City Match</strong><span data-i18n="v2.tests.city.line">What city matches your MBTI?</span></span></a>
+        <div class="related-grid">
+          <a href="/attachment-style/" data-related-slug="attachment-style"><img src="/portal/img/domains/love/attachment-style.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="v2.tests.attachment.name">Attachment Style</strong></a>
+          <a href="/love-language/" data-related-slug="love-language"><img src="/portal/img/domains/love/love-language.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.loveLanguage">Love-language reflection</strong></a>
+        </div>
+      </nav>
+      <button id="btn-retry" class="secondary wide" type="button" data-i18n="actions.retry">Try again</button>
       <div class="notice"><strong data-i18n="result.boundaryTitle">Keep the label lightly</strong><p data-i18n="result.boundary">It does not establish your personality or compatibility. Preferences can change by person and situation.</p></div>
-      <a id="next-action" class="primary link-button" href="/mbti-love/deck.html?lang=ko&amp;source=mbti_love_result" data-i18n="result.nextAction">Turn this into a real conversation</a>
-      <div class="actions"><button id="share-page" class="secondary" type="button" data-i18n="actions.share">Share this activity</button><button id="btn-retry" class="secondary" type="button" data-i18n="actions.retry">Try again</button></div>
-      <p id="share-status" class="status" role="status"></p>
-      <nav class="related" aria-label="Related reflections"><h3 data-i18n="result.relatedTitle">Two related reflections</h3><div class="related-grid">
-        <a href="/attachment-style/" data-related-slug="attachment-style"><span aria-hidden="true">⌁</span><strong data-i18n="related.attachmentStyle">Attachment reflection</strong></a>
-        <a href="/love-language/" data-related-slug="love-language"><span aria-hidden="true">✉</span><strong data-i18n="related.loveLanguage">Love-language reflection</strong></a>
-      </div></nav>
     </section>
   </main>
+  <dialog id="card-dialog" class="card-dialog" aria-labelledby="card-hold"><img id="card-image" alt=""><p id="card-hold" data-i18n="v2.hold">Press and hold the picture to save it.</p><button id="card-close" class="secondary wide" type="button" data-i18n="v2.close">Close</button></dialog>
   <footer><a href="/portal/" data-i18n="app.backHome">Back to DopaBrain</a></footer>
-  <script src="js/i18n.js"></script><script src="js/data.js"></script><script src="js/app.js"></script>
+  <script src="js/i18n.js"></script><script src="js/data.js"></script><script src="js/scenes.js"></script><script src="js/app.js?v=20261225"></script>
   <script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
-    <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>
 </html>

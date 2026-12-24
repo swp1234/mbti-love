@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Gambaran preferensi hubungan 4 huruf | DopaBrain",
-    "description": "Refleksi transparan 12 pilihan. Bukan tes MBTI resmi atau skor kecocokan.",
+    "title": "Tes gaya cinta MBTI | DopaBrain",
+    "description": "12 pilihan sehari-hari menunjukkan caramu memberi cinta. Lalu bandingkan dengan empat huruf pasanganmu.",
     "skipLink": "Lewati ke konten utama",
     "backHome": "Kembali ke DopaBrain"
   },
@@ -11,7 +11,7 @@
     "sub": "Pilih yang paling mendekati diri Anda dalam situasi hubungan sehari-hari. Tidak ada jawaban benar.",
     "boundaryTitle": "Gambaran preferensi, bukan kecocokan",
     "boundary": "Aktivitas buatan penulis ini bukan penilaian MBTI® resmi. Tidak dapat memprediksi keberhasilan hubungan atau niat orang lain.",
-    "start": "Mulai refleksi",
+    "start": "Mulai tes",
     "meta": "Sekitar 2 menit · 12 pilihan",
     "methodTitle": "Cara empat huruf dipilih",
     "method": "Setiap jawaban menambah satu poin pada satu huruf di sumbu yang ditampilkan. Huruf tertinggi dipakai; jika seri, jawaban pertama pada sumbu itu digunakan."
@@ -66,7 +66,7 @@
     "relatedTitle": "Dua refleksi terkait"
   },
   "actions": {
-    "share": "Bagikan aktivitas ini",
+    "share": "Kirim tes ini",
     "retry": "Coba lagi"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "Refleksi transparan 12 pilihan tentang preferensi hubungan:",
+    "text": "Tes gaya cinta MBTI: 12 pilihan sehari-hari, lalu bandingkan dengan pasanganmu.",
     "success": "Dibagikan atau disalin.",
     "failure": "Berbagi tidak tersedia di browser ini."
   },
@@ -116,5 +116,71 @@
     "title": "Cara memakainya bersama orang lain",
     "p1": "Kerjakan dua belas pilihan secara terpisah, lalu tukar jawaban sebelum melihat hurufnya. Pilih satu pertanyaan yang jawabannya berbeda dan ceritakan kejadian baru-baru ini yang menjelaskan alasannya. Contohnya biasanya lebih berguna daripada labelnya.",
     "p2": "Akhiri dengan satu pertanyaan praktis, misalnya bagaimana masing-masing ingin mendengar kabar buruk atau seberapa banyak kencan perlu direncanakan. Ingin lanjut? Coba kartu obrolan pasangan di situs ini."
+  },
+  "v2": {
+    "title": "Tes gaya cinta MBTI",
+    "sub": "12 pilihan sehari-hari menunjukkan caramu memberi cinta. Lalu bandingkan dengan empat huruf pasanganmu.",
+    "know": "Aku sudah tahu empat hurufku",
+    "show": "Lihat gaya cintaku",
+    "back": "Pertanyaan sebelumnya",
+    "letters": "Empat hurufmu",
+    "how": "Seperti apa dalam cinta",
+    "pair": "Bandingkan dengan pasangan",
+    "lead": "Pilih empat hurufnya. Pilihanmu tidak keluar dari halaman ini.",
+    "score": "{n} dari 4 huruf sama",
+    "save": "Simpan sebagai gambar",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba salah satu ini",
+    "styles": {
+      "SF": {
+        "name": "Perhatian hangat",
+        "text": "Kamu menunjukkan cinta lewat hal kecil tiap hari: makanan, pesan, mengingat kesukaannya."
+      },
+      "ST": {
+        "name": "Bantuan yang bisa diandalkan",
+        "text": "Kamu menunjukkan cinta dengan memperbaiki yang rusak, datang tepat waktu, dan menepati janji."
+      },
+      "NF": {
+        "name": "Obrolan mendalam",
+        "text": "Kamu menunjukkan cinta dengan bertanya, mendengar, dan mengatakan arti hubungan ini bagimu."
+      },
+      "NT": {
+        "name": "Ide yang jujur",
+        "text": "Kamu menunjukkan cinta dengan berpikir bersama: memecahkan masalah dan merencanakan hal baru."
+      }
+    },
+    "letter": {
+      "E": "Kamu mengucapkan cinta dengan kata-kata. Diamnya dia bisa terasa lebih lama dari sebenarnya.",
+      "I": "Kamu butuh waktu sendiri untuk mengenali perasaanmu. Pesan singkat “aku pikir dulu” membuatnya tenang.",
+      "S": "Kamu memperhatikan tindakan. Janji yang ditepati lebih berarti daripada kata-kata besar.",
+      "N": "Kamu mencari makna. Kamu suka membicarakan ke mana kalian menuju.",
+      "T": "Saat bertengkar, kamu mencari solusi dulu. Tanyakan apakah dia ingin saran atau pelukan.",
+      "F": "Saat bertengkar, kamu melihat perasaan dulu. Katakan juga dengan jelas apa yang ingin diubah.",
+      "J": "Kamu merasa dicintai saat kencan direncanakan dan ditepati. Perubahan mendadak melelahkanmu.",
+      "P": "Kamu merasa dicintai saat ada ruang untuk kejutan. Jadwal penuh terasa sesak."
+    },
+    "same": {
+      "EI": "Kebutuhan kalian akan obrolan dan ketenangan mirip.",
+      "SN": "Kalian mengenali tanda cinta yang sama.",
+      "TF": "Kalian menghadapi pertengkaran dengan urutan yang sama.",
+      "JP": "Kalian sepakat seberapa pasti rencana dibuat."
+    },
+    "differ": {
+      "EI": "Yang satu ingin bicara sekarang, yang lain butuh jeda. Sepakati kapan melanjutkannya.",
+      "SN": "Yang satu melihat tindakan, yang lain kata dan makna. Sebutkan satu hal yang membuat kalian merasa dicintai minggu ini.",
+      "TF": "Yang satu memberi solusi, yang lain ingin dihibur. Tanya dulu: “saran atau pelukan?”",
+      "JP": "Yang satu ingin rencana, yang lain ingin bebas. Tentukan harinya bersama dan biarkan sisanya terbuka."
+    },
+    "tests": {
+      "city": {
+        "name": "Tes Kota MBTI",
+        "line": "Kota mana yang cocok dengan MBTI-mu?"
+      },
+      "attachment": {
+        "name": "Gaya Kelekatan",
+        "line": "Tes gaya kelekatan"
+      }
+    }
   }
 }

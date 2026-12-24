@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "Preferencias de relación en 4 letras | DopaBrain",
-    "description": "Reflexión transparente de 12 elecciones. No es una prueba MBTI oficial ni una puntuación de compatibilidad.",
+    "title": "Test MBTI de estilo de amor | DopaBrain",
+    "description": "12 elecciones cotidianas muestran cómo sueles dar amor. Después compara con las cuatro letras de tu pareja.",
     "skipLink": "Ir al contenido",
     "backHome": "Volver a DopaBrain"
   },
@@ -11,7 +11,7 @@
     "sub": "Elige lo que más se parezca a ti en situaciones cotidianas. No hay respuestas correctas.",
     "boundaryTitle": "Preferencias, no compatibilidad",
     "boundary": "Es una actividad creada por el autor, no una evaluación MBTI® oficial. No predice el éxito de una relación ni las intenciones de otra persona.",
-    "start": "Empezar la reflexión",
+    "start": "Empezar el test",
     "meta": "Unos 2 minutos · 12 elecciones",
     "methodTitle": "Cómo se eligen las cuatro letras",
     "method": "Cada respuesta suma un punto a una letra del eje mostrado. Se muestra la mayor; en empate se usa tu primera respuesta en ese eje."
@@ -66,7 +66,7 @@
     "relatedTitle": "Dos reflexiones relacionadas"
   },
   "actions": {
-    "share": "Compartir esta actividad",
+    "share": "Enviar este test",
     "retry": "Repetir"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "Una reflexión transparente de 12 elecciones sobre preferencias de relación:",
+    "text": "Test MBTI de estilo de amor: 12 elecciones cotidianas y una comparación con tu pareja.",
     "success": "Compartido o copiado.",
     "failure": "No se puede compartir en este navegador."
   },
@@ -116,5 +116,71 @@
     "title": "Cómo usarlo con otra persona",
     "p1": "Haced las doce elecciones por separado e intercambiad respuestas antes de mirar las letras. Elegid una pregunta en la que no coincidís y contad un momento reciente que lo explique. El ejemplo suele servir más que la etiqueta.",
     "p2": "Terminad con una pregunta práctica: cómo preferís recibir malas noticias o cuánto debe planearse una cita. Si queréis seguir hablando, las cartas de conversación para parejas de este sitio continúan desde aquí."
+  },
+  "v2": {
+    "title": "Test MBTI de estilo de amor",
+    "sub": "12 elecciones cotidianas muestran cómo sueles dar amor. Después compara con las cuatro letras de tu pareja.",
+    "know": "Ya sé mis cuatro letras",
+    "show": "Ver mi estilo de amor",
+    "back": "Pregunta anterior",
+    "letters": "Tus cuatro letras",
+    "how": "Cómo se nota en el amor",
+    "pair": "Compara con tu pareja",
+    "lead": "Elige sus cuatro letras. Nada de lo que elijas sale de esta página.",
+    "score": "{n} de 4 letras en común",
+    "save": "Guardar como imagen",
+    "hold": "Mantén pulsada la imagen para guardarla.",
+    "close": "Cerrar",
+    "next": "Prueba uno de estos",
+    "styles": {
+      "SF": {
+        "name": "Cuidado cálido",
+        "text": "Muestras amor en lo pequeño de cada día: una comida, un mensaje, recordar lo que le gusta."
+      },
+      "ST": {
+        "name": "Ayuda constante",
+        "text": "Muestras amor arreglando lo que falla, llegando a tiempo y cumpliendo lo prometido."
+      },
+      "NF": {
+        "name": "Conversación profunda",
+        "text": "Muestras amor preguntando, escuchando y diciendo lo que la relación significa para ti."
+      },
+      "NT": {
+        "name": "Ideas sinceras",
+        "text": "Muestras amor pensando en equipo: resolvéis problemas y planeáis algo nuevo."
+      }
+    },
+    "letter": {
+      "E": "Dices el amor en voz alta. El silencio de la otra persona puede parecerte más largo de lo que es.",
+      "I": "Necesitas estar a solas para saber qué sientes. Un breve «déjame pensarlo» da calma a la otra persona.",
+      "S": "Te fijas en lo que alguien hace. Una promesa cumplida te dice más que un gran discurso.",
+      "N": "Buscas significado. Te gusta hablar de hacia dónde vais.",
+      "T": "En una discusión buscas primero la solución. Pregunta si quiere consejo o consuelo.",
+      "F": "En una discusión buscas primero el sentimiento. Di también con claridad qué quieres cambiar.",
+      "J": "Sientes amor cuando una cita se planea y se cumple. Los cambios de última hora te cansan.",
+      "P": "Sientes amor cuando hay sitio para la sorpresa. Una agenda llena puede agobiarte."
+    },
+    "same": {
+      "EI": "Necesitáis hablar y estar en calma en medidas parecidas.",
+      "SN": "Reconocéis las mismas señales de amor.",
+      "TF": "Lleváis una discusión en el mismo orden.",
+      "JP": "Coincidís en cuánto debe fijarse un plan."
+    },
+    "differ": {
+      "EI": "Uno quiere hablar ya y el otro necesita una pausa. Acordad cuándo retomarlo.",
+      "SN": "Uno mira los actos y el otro, las palabras y el significado. Contad algo que os hizo sentir amor esta semana.",
+      "TF": "Uno ofrece soluciones y el otro quiere consuelo. Preguntad antes: «¿consejo o abrazo?»",
+      "JP": "Uno quiere un plan y el otro, libertad. Fijad juntos el día y dejad libre el resto."
+    },
+    "tests": {
+      "city": {
+        "name": "Test de Ciudad MBTI",
+        "line": "¿Qué ciudad coincide con tu MBTI?"
+      },
+      "attachment": {
+        "name": "Estilo de Apego",
+        "line": "Test de estilo de apego"
+      }
+    }
   }
 }

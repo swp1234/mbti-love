@@ -1,7 +1,7 @@
 {
   "app": {
-    "title": "4-Letter Relationship Preference Snapshot | DopaBrain",
-    "description": "A transparent 12-choice relationship-preference reflection. Not an official MBTI assessment or compatibility score.",
+    "title": "MBTI love style test | DopaBrain",
+    "description": "12 everyday choices show how you tend to give love. Then compare with your partner's four letters.",
     "skipLink": "Skip to main content",
     "backHome": "Back to DopaBrain"
   },
@@ -11,7 +11,7 @@
     "sub": "Choose what feels closer in everyday relationship situations. There are no right answers.",
     "boundaryTitle": "A preference snapshot, not compatibility",
     "boundary": "This author-created activity is not an official MBTI® assessment. It cannot predict relationship success or another person’s intentions.",
-    "start": "Start the reflection",
+    "start": "Start the test",
     "meta": "About 2 minutes · 12 choices",
     "methodTitle": "How the four letters are chosen",
     "method": "Each answer adds one point to one letter on its shown axis. The higher letter is displayed; a tie uses your first answer on that axis."
@@ -66,7 +66,7 @@
     "relatedTitle": "Two related reflections"
   },
   "actions": {
-    "share": "Share this activity",
+    "share": "Send this test",
     "retry": "Try again"
   },
   "related": {
@@ -108,7 +108,7 @@
     }
   },
   "share": {
-    "text": "A transparent 12-choice relationship-preference reflection:",
+    "text": "MBTI love style test: 12 everyday choices, then compare with your partner.",
     "success": "Shared or copied.",
     "failure": "Sharing is unavailable in this browser."
   },
@@ -116,5 +116,71 @@
     "title": "Using the snapshot with someone else",
     "p1": "Do the twelve choices separately, then swap answers before you look at the letters. Pick one question where you differed and each describe a recent moment that shows why. The example is usually more useful than the label.",
     "p2": "Ask one practical question at the end, such as how you each like to hear bad news or how much of a date should be planned. If you want more to talk about, the couple conversation cards on this site continue from here."
+  },
+  "v2": {
+    "title": "MBTI love style test",
+    "sub": "12 everyday choices show how you tend to give love. Then compare with your partner's four letters.",
+    "know": "I already know my four letters",
+    "show": "Show my love style",
+    "back": "Previous question",
+    "letters": "Your four letters",
+    "how": "How it shows in love",
+    "pair": "Compare with your partner",
+    "lead": "Choose their four letters. Nothing you choose leaves this page.",
+    "score": "{n} of 4 letters in common",
+    "save": "Save as a picture",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close",
+    "next": "Try one of these next",
+    "styles": {
+      "SF": {
+        "name": "Warm care",
+        "text": "You show love in small daily things: a meal, a message, remembering what they like."
+      },
+      "ST": {
+        "name": "Steady help",
+        "text": "You show love by fixing what is broken, turning up on time and doing what you promised."
+      },
+      "NF": {
+        "name": "Deep talk",
+        "text": "You show love by asking, listening and saying what the relationship means to you."
+      },
+      "NT": {
+        "name": "Honest ideas",
+        "text": "You show love by thinking along: solving problems together and planning something new."
+      }
+    },
+    "letter": {
+      "E": "You talk about love out loud. Silence from the other side can feel longer than it is.",
+      "I": "You need time alone to know what you feel. A short “let me think” keeps the other person calm.",
+      "S": "You notice what someone does. A kept promise says more to you than a big speech.",
+      "N": "You look for meaning. You like to talk about where the two of you are going.",
+      "T": "In a fight you look for the solution first. Ask once whether they want advice or comfort.",
+      "F": "In a fight you look for the feeling first. Say plainly what you want to change as well.",
+      "J": "You feel loved when a date is planned and kept. Last-minute changes cost you energy.",
+      "P": "You feel loved when there is room for surprise. A full calendar can feel tight."
+    },
+    "same": {
+      "EI": "You need talk and quiet in similar amounts.",
+      "SN": "You notice the same signs of love.",
+      "TF": "You handle a fight in the same order.",
+      "JP": "You agree on how fixed a plan should be."
+    },
+    "differ": {
+      "EI": "One wants to talk now, the other needs a pause. Agree on a time to come back to it.",
+      "SN": "One looks for actions, the other for words and meaning. Name one thing that made you feel loved this week.",
+      "TF": "One offers a solution, the other wants comfort. Ask first: “advice or a hug?”",
+      "JP": "One wants a plan, the other wants freedom. Fix the day together and leave the rest open."
+    },
+    "tests": {
+      "city": {
+        "name": "MBTI City Test",
+        "line": "Which city matches your MBTI?"
+      },
+      "attachment": {
+        "name": "Attachment Style",
+        "line": "Attachment style test"
+      }
+    }
   }
 }
