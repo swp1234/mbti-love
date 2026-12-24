@@ -1,5 +1,5 @@
 const CACHE_PREFIX='mbti-love-';
-const CACHE_NAME=`${CACHE_PREFIX}v14-wording`;
+const CACHE_NAME=`${CACHE_PREFIX}v15-preview`;
 const BASE='/mbti-love/';
 const LOCALES=['ko','en','ja','es','pt','zh','id','tr','de','fr','hi','ru'];
 const ASSETS=[BASE,`${BASE}index.html`,`${BASE}deck.html`,`${BASE}css/style.css`,`${BASE}css/deck.css`,`${BASE}js/app.js`,`${BASE}js/reading.js`,`${BASE}js/deck.js`,`${BASE}js/data.js`,`${BASE}js/scenes.js`,`${BASE}js/i18n.js`,`${BASE}manifest.json`,`${BASE}icon-192.svg`,`${BASE}icon-512.svg`,...LOCALES.map(lang=>`${BASE}js/locales/${lang}.json`)];
