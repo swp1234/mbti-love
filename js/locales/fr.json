@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Test MBTI du style amoureux | DopaBrain",
+    "title": "Test MBTI amour - votre style et la comparaison à deux | DopaBrain",
     "description": "12 choix du quotidien montrent comment vous donnez de l’amour. Comparez ensuite avec les quatre lettres de votre partenaire.",
     "skipLink": "Aller au contenu",
     "backHome": "Retour à DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Soutien fiable",
-        "text": "Vous montrez votre amour en réparant, en étant à l’heure et en tenant vos promesses."
+        "text": "Vous montrez votre amour en réparant et en tenant vos promesses."
       },
       "NF": {
         "name": "Grandes conversations",
@@ -182,5 +182,105 @@
         "line": "Test de style d'attachement"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Vous parlez en premier, vous fixez la date et vous passez à l’action à deux. Quand quelqu’un vous plaît, vous en faites plutôt une chose utile à faire pour cette personne.",
+      "ESTP": "Vous faites le premier pas, mais l’agenda reste vide. On se voit, on fait quelque chose, et si un problème surgit, on le règle sur place.",
+      "ESFJ": "Vous parlez en premier et vous préparez des choses à faire à deux. Vous êtes à l’écoute de son humeur, tout en aimant que le rendez-vous soit fixé.",
+      "ESFP": "Vous approchez avec le sourire et suivez l’humeur du jour. Savoir si vous vous amusez maintenant passe avant le prochain plan.",
+      "ENTJ": "Vous ouvrez la conversation et transformez vos idées d’avenir en projet concret. En amour aussi, vous êtes à l’aise quand la direction et les raisons sont claires.",
+      "ENTP": "Vous parlez en premier et suivez la conversation où qu’elle saute. Retourner une idée à deux vous attire plus qu’un parcours tout tracé.",
+      "ENFJ": "Vous ouvrez la conversation et demandez à l’autre ce qu’il ressent. Le temps d’un vrai échange, vous le réservez au lieu de le laisser au hasard.",
+      "ENFP": "Vous faites le premier pas et arrivez vite aux sujets intimes. Le rendez-vous n’a pas de scénario : vous allez là où le courant passe ce jour-là.",
+      "ISTJ": "Plutôt que de vous avancer, vous attendez qu’on vous parle. En revanche, vous tenez très concrètement ce qui a été convenu : un amour discret.",
+      "ISTP": "Vous observez, vous attendez et vous agissez au bon moment. Essayer les choses sur le vif vous va mieux qu’un plan établi à l’avance.",
+      "ISFJ": "Vous ne faites pas forcément le premier pas, mais vous sentez l’humeur de l’autre et préparez quelque chose pour vous deux. Votre attention est dans le plan.",
+      "ISFP": "Vous attendez que l’autre s’approche, puis vous vous ouvrez en faisant quelque chose côte à côte. L’envie du jour compte plus que le programme.",
+      "INTJ": "Au début vous attendez, mais cela change quand la conversation devient profonde. Vous pensez l’avenir calmement et aimez le mettre en ordre.",
+      "INTP": "Quand on vous parle, vos idées se mettent en route. Ni la date ni la conclusion ne pressent : vous aimez les longues conversations qui pèsent le pour et le contre.",
+      "INFJ": "Vous attendez plutôt que de vous avancer, mais vous imaginez déjà le lieu d’une vraie conversation. Le ressenti compte pour vous, un rendez-vous clair aussi.",
+      "INFP": "Vous attendez en silence, puis abordez les sujets profonds dès que le lien se fait sentir. La sincérité du moment compte plus que les dates ou les formes."
+    },
+    "clarity": {
+      "clear": "Vos quatre lettres n’ont reçu que des réponses d’un seul côté. Douze réponses racontent la même chose : le résultat est très net.",
+      "lean": "Aucune lettre n’est à égalité, mais quelques réponses vont dans l’autre sens. Les lettres sont fixées, avec des exceptions.",
+      "tieEI": "E et I sont à égalité, 1 à 1. Votre réponse sur le premier rendez-vous a tranché, alors gardez une marge sur cette lettre.",
+      "tieTF": "T et F sont à égalité, 2 à 2. Votre réponse sur un moment difficile de votre partenaire a tranché, alors gardez une marge sur cette lettre.",
+      "tieBoth": "Égalité entre E et I, et aussi entre T et F. Deux de vos quatre lettres tiennent chacune à une seule réponse donnée plus tôt : c’était très serré."
+    },
+    "split": {
+      "E2": "Au premier rendez-vous comme en cas de conflit, vous avez choisi de parler. Vous prenez la parole avant que le silence s’installe.",
+      "I2": "Au premier rendez-vous vous attendez, en cas de conflit vous réfléchissez d’abord. Les deux fois, le temps est passé avant les mots.",
+      "E1": "Vous parlez en premier à une rencontre, mais en cas de conflit vous préférez réfléchir de votre côté. Vous n’êtes pas la même personne dans l’élan et dans le heurt.",
+      "I1": "Au premier rendez-vous vous attendez, mais en cas de conflit vous voulez parler tout de suite. Votre calme ne veut pas dire que vous laissez traîner.",
+      "S3": "Le rendez-vous, l’essentiel, les activités à deux : chaque fois vous avez choisi de vivre l’instant. Un S sans hésitation.",
+      "S2": "Faire des choses à deux l’emporte, avec une réponse pour la conversation ou l’avenir. À une réponse près, c’était un N.",
+      "N3": "Les trois fois, vous avez choisi la conversation profonde et l’avenir. Ce que vous vous êtes dit vous reste plus que ce que vous avez fait.",
+      "N2": "La conversation et l’avenir l’emportent, avec une réponse pour la joie du moment ou une expérience. À une réponse près, c’était un S.",
+      "T4": "Consoler, montrer son amour, décider, choisir quelqu’un : quatre fois, vous avez choisi la solution, le raisonnement ou l’acte. Un T solide.",
+      "T3": "Trois réponses sur quatre vont vers la solution, le raisonnement ou l’acte. La dernière suit le sentiment : dire que vous raisonnez toujours serait injuste.",
+      "T2": "Deux réponses viennent de la tête, deux du cœur. C’est un T seulement parce que, dans un moment difficile, vous avez d’abord choisi la solution.",
+      "F4": "Consoler, montrer son amour, décider, choisir quelqu’un : quatre fois, vous avez choisi le sentiment. Un F solide.",
+      "F3": "Trois réponses sur quatre suivent le sentiment. La dernière raisonne ou agit : vous n’avancez donc pas à la seule émotion.",
+      "F2": "Deux réponses viennent du cœur, deux de la tête. C’est un F seulement parce que, dans un moment difficile, vous avez d’abord choisi l’empathie.",
+      "J3": "La préparation, le déroulé du rendez-vous, la forme de la relation : trois fois, vous préférez que ce soit fixé.",
+      "J2": "Le fixe l’emporte, mais une réponse sur trois laisse de la place. Un J avec un coin où changer de plan ne gêne pas.",
+      "P3": "La préparation, le déroulé du rendez-vous, la forme de la relation : trois fois, vous préférez laisser ouvert.",
+      "P2": "L’ouvert l’emporte, mais une réponse sur trois demande du fixe. Un P avec une chose que vous voulez tout de même voir réglée."
+    },
+    "answer": {
+      "q1a": "Vous ne laissez pas un silence gênant s’installer. L’autre se détend, mais à force de soigner l’ambiance, votre propre histoire peut passer à la trappe.",
+      "q1b": "Vous regardez d’abord le rythme de l’autre. Un sourire ou une courte question montre qu’attendre n’est pas un manque d’intérêt.",
+      "q2a": "Vous faites confiance à ce qui vient une fois ensemble. Si l’autre a besoin de se préparer, fixez au moins l’heure.",
+      "q2b": "Pour vous, le rendez-vous commence avant de se voir. Chercher et réserver, c’est aussi de l’affection : vous pouvez le dire.",
+      "q3a": "Face à quelqu’un qui va mal, vous cherchez ce qui allégerait les choses. Demandez d’abord « je t’aide ou je t’écoute ? » et l’attention passera mieux.",
+      "q3b": "Vous vous asseyez près de la personne avant de regarder le problème. Les solutions peuvent attendre qu’elle ait repris son souffle.",
+      "q4a": "Vous avez choisi le rendez-vous dont on retient les paroles, pas le lieu. Certains jours, une table au calme suffit.",
+      "q4b": "Vous avez choisi de bouger côte à côte plutôt que de rester face à face. Se perdre et en rire vous reste plus longtemps qu’un long discours.",
+      "q5a": "En plus de profiter du présent, vous voulez savoir si vous regardez du même côté. Parler d’avenir montre que vous voyez cette relation durer.",
+      "q5b": "Vous regardez si vous avez ri aujourd’hui, pas les promesses lointaines. Si on vous parle d’avenir, dites que vous ne fuyez pas : vous tenez au présent.",
+      "q6a": "Vous ne voulez pas finir la journée sur une fâcherie. Si l’autre n’est pas prêt, convenir d’un moment pour en parler vous apaise déjà.",
+      "q6b": "Vous préférez ne pas laisser de mots dits sous le coup de la colère. Mais l’autre ne voit que le silence : dites quand vous y reviendrez.",
+      "q7a": "Vous le dites au lieu de laisser deviner. Ajoutez un merci pour une chose précise, et même la phrase habituelle paraît neuve.",
+      "q7b": "Vous le montrez en réparant et en prenant soin. Cela passe parfois inaperçu, alors mettez-y des mots de temps en temps.",
+      "q8a": "Un rythme à peu près régulier d’appels et de rendez-vous vous rassure. Demandez parfois s’il vous convient encore à tous les deux.",
+      "q8b": "Pour vous, se laisser du temps libre est aussi de l’affection. Pour que la liberté ne ressemble pas à de la distance, fixez le prochain rendez-vous.",
+      "q9a": "Même quand quelqu’un vous plaît beaucoup, vous vérifiez vos raisons avant d’agir. Racontez aussi votre réflexion, et la conclusion ne semblera pas froide.",
+      "q9b": "Le cœur décide, l’explication vient après. Si on vous demande pourquoi, il suffit de commencer par ce que vous avez ressenti.",
+      "q10a": "Vous attendez la discussion d’après plus que le film. Vous voulez entendre jusqu’au bout pourquoi l’autre pense ainsi.",
+      "q10b": "Vous aimez débuter à deux. Peu importe de bien faire : l’avoir essayé ensemble devient une histoire rien qu’à vous.",
+      "q11a": "Même avec des papillons dans le ventre, vous imaginez la vie à deux. Dites ce que vous pouvez donner autant que ce que vous cherchez, et cela ne ressemblera pas à un entretien.",
+      "q11b": "Vous vous fiez à ce que vous ressentez ensemble plus qu’à une liste. Retrouvez le geste qui a fait naître ce sentiment, et le choix devient plus clair.",
+      "q12a": "Savoir ce qui vient ensuite vous permet d’être pleinement avec l’autre. Un plan B pour le jour où tout déraille aide encore plus.",
+      "q12b": "Même devant un restaurant fermé, vous trouvez un autre chemin. Si l’autre a l’air fatigué, choisissez un endroit au lieu de dire « comme tu veux »."
+    },
+    "odd": {
+      "S": "Vous choisissiez la conversation et l’avenir ; seule cette réponse va vers l’instant vécu à deux.",
+      "N": "Vous choisissiez de faire des choses à deux ; seule cette réponse va vers la conversation ou l’avenir.",
+      "T": "Vous suiviez le sentiment ; ici seulement, la tête ou les mains sont passées devant.",
+      "F": "Vous raisonniez et cherchiez des solutions ; ici seulement, le sentiment est passé devant.",
+      "J": "Vous laissiez les choses ouvertes ; seule cette réponse demande du fixe.",
+      "P": "Vous fixiez les choses ; seule cette réponse les laisse ouvertes.",
+      "tieEI": "Elle va à l’inverse de votre réponse sur le premier rendez-vous et met E et I à égalité, 1 à 1.",
+      "tieTF": "Elle va à l’inverse de votre réponse sur un moment difficile : c’est l’une des deux qui mettent T et F à égalité, 2 à 2.",
+      "none": "Aucune réponse ne sort de la ligne. Les douze sont du même côté que vos quatre lettres."
+    },
+    "say": {
+      "aa": "Quand quelque chose me blesse, j’ai envie d’en parler le jour même. Si je saute sur les solutions, dis-moi « écoute-moi, c’est tout ».",
+      "ab": "Quand quelque chose me blesse, j’ai envie d’en parler le jour même. Ce n’est pas pour me disputer, je veux d’abord entendre ce que tu ressens.",
+      "ba": "Si je me tais après une dispute, ce n’est pas de la colère : je cherche comment arranger les choses. Dès que c’est clair, je viens t’en parler.",
+      "bb": "Après une dispute, je vais réfléchir un moment de mon côté. En revenant, avant de savoir qui avait raison, je te demanderai ce que tu as ressenti.",
+      "q7a": "Je vais te dire souvent « je t’aime », alors dis-moi aussi ce que tu aimes entendre.",
+      "q7b": "Les jours où je parle peu, regarde ce que j’ai fait pour toi. Tout ce que je ressens est là."
+    },
+    "splitTitle": "Le score de chaque lettre",
+    "whyTitle": "Les réponses derrière ce résultat",
+    "moreTitle": "Lire vos autres réponses",
+    "oddTitle": "La réponse qui sort de la ligne",
+    "sayTitle": "Une phrase à dire à votre partenaire",
+    "sayLead": "Choisie d’après trois réponses : le conflit, le réconfort et votre façon de montrer l’amour.",
+    "known": "Vous avez choisi les lettres directement, il n’y a donc pas de réponses à lire. Répondez aux 12 questions pour voir le score de chaque lettre et ce qui l’a décidée.",
+    "knownCta": "Répondre aux 12 questions"
   }
 }

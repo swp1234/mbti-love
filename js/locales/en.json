@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "MBTI love style test | DopaBrain",
+    "title": "MBTI Love Style Test: 12 Everyday Choices | DopaBrain",
     "description": "12 everyday choices show how you tend to give love. Then compare with your partner's four letters.",
     "skipLink": "Skip to main content",
     "backHome": "Back to DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Steady help",
-        "text": "You show love by fixing what is broken, turning up on time and doing what you promised."
+        "text": "You show love by fixing what is broken and doing what you promised."
       },
       "NF": {
         "name": "Deep talk",
@@ -182,5 +182,105 @@
         "line": "Attachment style test"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "You open the conversation, set the date and get things done together. When you like someone, you turn it into something useful you can do for them.",
+      "ESTP": "You make the first move but leave the calendar blank. Meet, do something, and if a problem turns up, sort it out on the spot.",
+      "ESFJ": "You start talking first and line up things to do together. You watch how the other person feels, and you still like the plan to be settled.",
+      "ESFP": "You walk up smiling and follow the mood of the day. Whether you are both having fun now comes before what happens next.",
+      "ENTJ": "You open the conversation and turn talk about the future into an actual plan. In love, too, you are at ease when the direction and the reasons are clear.",
+      "ENTP": "You speak first and follow the talk wherever it jumps. Picking an idea apart together appeals to you more than a fixed route.",
+      "ENFJ": "You open the conversation and ask how the other person feels. Time for a real talk is something you set aside, not something you leave to luck.",
+      "ENFP": "You make the first move and get to the personal things quickly. The date has no script; you go wherever the two of you click.",
+      "ISTJ": "You wait for the other person to speak rather than step forward. What you do bring is concrete: the promise you keep and the thing you said you would do.",
+      "ISTP": "You watch, wait and move when it counts. Trying things together as they come suits you better than a plan made in advance.",
+      "ISFJ": "You may not go first, but you notice moods and prepare things to do together. Your care is built into the plan.",
+      "ISFP": "You wait for the other person to come closer, then open up while doing something side by side. The feel of the day matters more than the schedule.",
+      "INTJ": "You hold back at first, and that changes once the talk gets deep. You think the future through calmly and like to put it in order.",
+      "INTP": "Once someone starts the conversation, your ideas come out. You are in no rush to fix the date or the conclusion; you like a long talk that weighs things up.",
+      "INFJ": "You wait rather than go first, yet you already picture the place for a real talk. Feelings matter to you, and so does a clear arrangement.",
+      "INFP": "You wait quietly, then bring up the deep things once you feel a connection. What is sincere in the moment counts more than dates or form."
+    },
+    "clarity": {
+      "clear": "All four letters got answers from one side only. Twelve answers told the same story, so this is a very clear result.",
+      "lean": "No letter was tied, but some answers went the other way. The letters are settled, with exceptions.",
+      "tieEI": "E and I tied at 1 to 1. Your first-date answer decided the letter, so hold this one loosely.",
+      "tieTF": "T and F tied at 2 to 2. Your answer about a partner having a hard time decided the letter, so hold this one loosely.",
+      "tieBoth": "E and I tied, and so did T and F. Two of your four letters were decided by a single earlier answer, so this was a close call."
+    },
+    "split": {
+      "E2": "On a first date and after a fight, you chose to speak up. You open your mouth before the silence gets long.",
+      "I2": "You chose to wait on a first date and to think alone after a fight. Both times, time came before words.",
+      "E1": "You talk first when you meet someone, yet after a fight you chose time alone. You act differently when it sparkles and when it clashes.",
+      "I1": "You wait on a first date, but in a fight you want to talk right away. Quiet at first does not mean you let problems sit.",
+      "S3": "The date, what matters most, the things to do together: each time you chose living it now. An S with no hesitation.",
+      "S2": "Doing things together came out ahead, with one answer for talk or the future. Change one answer and this would be an N.",
+      "N3": "All three times you chose deep talk and the future. What you said to each other stays with you longer than what you did.",
+      "N2": "Talk and the future came out ahead, with one answer for present joy or a new experience. Change one answer and this would be an S.",
+      "T4": "Comforting, showing love, deciding, choosing a partner: all four times you went with solving, reasoning or doing. A steady T.",
+      "T3": "Three of four answers were about solving, reasoning or doing. The other one followed feeling, so “always rational” would not be fair to you.",
+      "T2": "Two answers came from the head and two from the heart. It became a T only because you reached for a solution first when a partner was struggling.",
+      "F4": "Comforting, showing love, deciding, choosing a partner: all four times you went with feeling. A steady F.",
+      "F3": "Three of four answers went with feeling. The other one reasoned or acted, so you do not run on emotion alone.",
+      "F2": "Two answers came from the heart and two from the head. It became an F only because you chose empathy first when a partner was struggling.",
+      "J3": "Preparing a date, moving through it, the shape of the relationship: all three times, settled felt better to you.",
+      "J2": "Settled came out ahead, but one answer in three left things open. A J with one corner where a change of plan is fine.",
+      "P3": "Preparing a date, moving through it, the shape of the relationship: all three times you chose to leave it open.",
+      "P2": "Open came out ahead, but one answer in three was for something fixed. A P with one thing you do want settled."
+    },
+    "answer": {
+      "q1a": "You do not leave an awkward silence alone. The other person relaxes, though while you look after the mood your own story may get left out.",
+      "q1b": "You look at the other person’s pace first. A smile or one short question shows that waiting does not mean you are not interested.",
+      "q2a": "You trust what comes up once you are together. If the other person needs time to get ready, at least fix the hour.",
+      "q2b": "For you the date starts before you meet. The time spent searching and booking is affection too, so it is fine to mention it.",
+      "q3a": "When you see someone struggling, you look for a way to make it lighter. Asking “help or just listen?” first lets that care come through.",
+      "q3b": "You sit down next to the person before you look at the problem. Solutions can wait until they have caught their breath.",
+      "q4a": "You picked the date remembered for what was said, not where it was. Some days one quiet table is enough.",
+      "q4b": "You picked moving side by side over sitting face to face. Getting lost and laughing about it lasts longer for you than a long speech.",
+      "q5a": "Besides enjoying the present, you want to know if you are looking the same way. Bringing up the future means you see this lasting.",
+      "q5b": "You look at whether you both laughed today, not at far-off promises. If asked about the future, say you are not dodging, you value now.",
+      "q6a": "You do not want to end the day on bad terms. If the other person is not ready, just agreeing on when to talk can settle you.",
+      "q6b": "You would rather not leave behind words said in anger. The other person only sees silence, though, so say when you will come back to it.",
+      "q7a": "You say it instead of leaving them to guess. Add one thing you were grateful for and even a phrase you use often sounds new.",
+      "q7b": "Fixing and taking care of things is how you show it. It can go unnoticed, so put it into words now and then.",
+      "q8a": "You relax when there is a rough rhythm to calls and meetings. Ask once in a while if that rhythm still suits you both.",
+      "q8b": "You see leaving each other free time as affection. So that freedom does not look like distance, keep one next date on the calendar.",
+      "q9a": "Even when you are smitten, you check the reasons before you move. Share how you got there, not just the verdict, and it will not sound cold.",
+      "q9b": "Your heart decides and the explanation follows. If you are asked why, it is enough to begin with how you felt.",
+      "q10a": "You look forward to the talk after the film more than the film. You want to hear why the other person thinks that way, right to the end.",
+      "q10b": "You like being beginners together. Not doing it well, but having tried it, becomes a story only you two have.",
+      "q11a": "Even with butterflies, you picture what living together would be like. Say what you can give as well as what you want, so it does not feel like an interview.",
+      "q11b": "You trust how it feels to be together over any checklist. Recall which small act caused that feeling and the choice gets clearer.",
+      "q12a": "Knowing what comes next lets you focus on the person. A plan B for the day it falls apart makes it easier still.",
+      "q12b": "You look for another way even outside a closed restaurant. When the other person looks tired, pick one place instead of saying “anywhere is fine”."
+    },
+    "odd": {
+      "S": "You kept choosing talk and the future; only this answer was about living it now.",
+      "N": "You kept choosing to do things together; only this answer was about talk or the future.",
+      "T": "You kept following feeling; only here did your head or your hands go first.",
+      "F": "You kept reasoning and solving; only here did feeling go first.",
+      "J": "You kept leaving things open; only this answer wanted something settled.",
+      "P": "You kept settling things; only this answer left them open.",
+      "tieEI": "It went against your first-date answer and made E and I a 1 to 1 tie.",
+      "tieTF": "It went against your answer about a partner having a hard time, and it is one of the two that made T and F a 2 to 2 tie.",
+      "none": "No answer went against the pattern. All twelve were on the same side as your four letters."
+    },
+    "say": {
+      "aa": "When something hurts, I want to talk about it that same day. If I jump to solutions, just tell me “listen for now”.",
+      "ab": "When something hurts, I want to talk about it that same day. I am not trying to argue, I want to hear how you feel first.",
+      "ba": "If I go quiet after a fight, I am not angry, I am working out how to fix it. I will come to you once it is clear.",
+      "bb": "After a fight I will take a little time alone. When I come back, I will ask how you felt before we get to who was right.",
+      "q7a": "I am going to say “I love you” a lot, so tell me what you like to hear, too.",
+      "q7b": "On days when I say little, look at what I did for you. That is where I put it."
+    },
+    "splitTitle": "How close each letter was",
+    "whyTitle": "The answers behind this result",
+    "moreTitle": "Read the rest of your answers",
+    "oddTitle": "The answer that broke the pattern",
+    "sayTitle": "Something to say to your partner",
+    "sayLead": "Chosen from three answers: how you argue, how you comfort and how you show love.",
+    "known": "You picked the letters directly, so there are no answers to read. Take the 12 questions to see how close each letter was and which answers decided it.",
+    "knownCta": "Answer the 12 questions"
   }
 }

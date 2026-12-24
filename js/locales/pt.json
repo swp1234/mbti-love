@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Teste MBTI de estilo de amor | DopaBrain",
+    "title": "Teste MBTI de amor - seu estilo e comparação com o par | DopaBrain",
     "description": "12 escolhas do dia a dia mostram como você costuma dar amor. Depois compare com as quatro letras do seu par.",
     "skipLink": "Ir para o conteúdo",
     "backHome": "Voltar ao DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Ajuda constante",
-        "text": "Você mostra amor consertando o que quebrou, chegando na hora e cumprindo o que prometeu."
+        "text": "Você mostra amor consertando o que quebrou e cumprindo o que prometeu."
       },
       "NF": {
         "name": "Conversa profunda",
@@ -182,5 +182,105 @@
         "line": "Teste de estilo de apego"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Você puxa conversa, marca a data e vocês já se põem em movimento. Quando gosta de alguém, tende a transformar isso em algo útil que pode fazer pela pessoa.",
+      "ESTP": "Você dá o primeiro passo, mas deixa a agenda em branco. Primeiro se ver e fazer algo; se aparecer um problema, vocês resolvem na hora.",
+      "ESFJ": "Você puxa conversa e já deixa preparado algo para fazerem a dois. Repara em como a pessoa está e, mesmo assim, gosta do combinado bem claro.",
+      "ESFP": "Você chega sorrindo e segue o clima do dia. Antes do próximo plano, olha se vocês dois estão se divertindo agora.",
+      "ENTJ": "Você abre a conversa e leva o papo sobre o futuro para um plano concreto. No amor também, fica à vontade quando a direção e os motivos estão claros.",
+      "ENTP": "Você puxa conversa e acompanha o assunto aonde ele pular. Mais que um roteiro pronto, o que atrai você é virar uma ideia do avesso a dois.",
+      "ENFJ": "Você abre a conversa e pergunta como a pessoa se sente. O tempo para falar a fundo você reserva, não deixa por conta da sorte.",
+      "ENFP": "Você dá o primeiro passo e logo chega aos assuntos íntimos. O encontro não tem roteiro: você vai para onde a conexão do dia levar.",
+      "ISTJ": "Em vez de tomar a frente, você espera a pessoa falar. Em troca, cumpre de forma bem concreta o que combinou: é um amor tranquilo.",
+      "ISTP": "Você observa, espera e age quando precisa. Experimentar as coisas na hora combina mais com você do que um plano feito antes.",
+      "ISFJ": "Você pode não dar o primeiro passo, mas percebe o humor da pessoa e prepara algo para os dois. Seu carinho vem dentro do plano.",
+      "ISFP": "Você espera a pessoa se aproximar e se abre enquanto fazem algo lado a lado. Segue a sensação do dia mais do que o horário.",
+      "INTJ": "No começo você espera, mas isso muda quando a conversa fica profunda. Pensa no futuro com calma e gosta de deixar tudo organizado.",
+      "INTP": "Quando alguém puxa conversa, suas ideias começam a sair. Você não tem pressa de fechar a data nem a conclusão: gosta de um papo longo que pesa tudo.",
+      "INFJ": "Você espera em vez de tomar a frente, mas já imagina o lugar para uma conversa profunda. Valoriza o que se sente e prefere o combinado bem claro.",
+      "INFP": "Você espera em silêncio e traz os assuntos profundos quando sente conexão. A sinceridade do momento pesa mais que datas ou formalidades."
+    },
+    "clarity": {
+      "clear": "As quatro letras receberam respostas de um lado só. Doze respostas contam a mesma história: é um resultado bem nítido.",
+      "lean": "Nenhuma letra empatou, mas há respostas do outro lado. As letras estão definidas, com exceções.",
+      "tieEI": "E e I empataram em 1 a 1. Sua resposta sobre o primeiro encontro definiu a letra, então leve esta com folga.",
+      "tieTF": "T e F empataram em 2 a 2. O que você escolheu para quando seu par está mal definiu a letra, então leve esta com folga.",
+      "tieBoth": "E e I empataram, e T e F também. Duas das suas quatro letras foram definidas por uma única resposta anterior: foi por pouco."
+    },
+    "split": {
+      "E2": "No primeiro encontro e depois de uma briga, você escolheu falar. Abre a boca antes que o silêncio se alongue.",
+      "I2": "No primeiro encontro você escolheu esperar e, depois de uma briga, pensar a sós. Nas duas vezes, o tempo veio antes das palavras.",
+      "E1": "Você puxa conversa ao conhecer alguém, mas depois de uma briga escolheu pensar a sós. No encanto e no atrito, você age de formas diferentes.",
+      "I1": "No primeiro encontro você espera, mas no conflito quer conversar logo. Seu jeito quieto não quer dizer que deixe os problemas para depois.",
+      "S3": "O encontro, o mais importante, o que fazer a dois: sempre escolheu viver o agora. Um S sem hesitação.",
+      "S2": "Fazer coisas a dois ficou na frente, com uma resposta para a conversa ou o futuro. Com uma resposta diferente, seria N.",
+      "N3": "Nas três vezes você escolheu a conversa profunda e o futuro. O que vocês disseram fica mais do que o que fizeram.",
+      "N2": "A conversa e o futuro ficaram na frente, com uma resposta para a alegria de agora ou uma experiência. Com uma resposta diferente, seria S.",
+      "T4": "Consolar, mostrar amor, decidir, escolher alguém: nas quatro vezes você foi para resolver, raciocinar ou agir. Um T firme.",
+      "T3": "Três de quatro respostas foram de resolver, raciocinar ou agir. A outra seguiu o sentimento, então dizer que você é só razão não seria justo.",
+      "T2": "Duas respostas vieram da cabeça e duas do coração. Virou T só porque, quando seu par está mal, você escolheu primeiro a solução.",
+      "F4": "Consolar, mostrar amor, decidir, escolher alguém: nas quatro vezes você foi pelo sentimento. Um F firme.",
+      "F3": "Três de quatro respostas seguiram o sentimento. A outra raciocinou ou agiu, então você não se move só pela emoção.",
+      "F2": "Duas respostas vieram do coração e duas da cabeça. Virou F só porque, quando seu par está mal, você escolheu primeiro a empatia.",
+      "J3": "Preparar o encontro, o ritmo do dia, o formato da relação: nas três vezes você preferiu o que está definido.",
+      "J2": "O definido ficou na frente, mas uma de três respostas deixou espaço. Um J com um cantinho em que mudar de plano não incomoda.",
+      "P3": "Preparar o encontro, o ritmo do dia, o formato da relação: nas três vezes você preferiu deixar em aberto.",
+      "P2": "O aberto ficou na frente, mas uma de três respostas pediu algo fixo. Um P com uma coisa que você quer, sim, deixar combinada."
+    },
+    "answer": {
+      "q1a": "Você não deixa o silêncio constrangedor se instalar. A pessoa relaxa, mas, cuidando do clima, a sua história pode ficar de fora.",
+      "q1b": "Você olha primeiro o ritmo da pessoa. Um sorriso ou uma pergunta curta mostra que esperar não é falta de interesse.",
+      "q2a": "Você confia no que surge na hora mais do que num roteiro. Se a pessoa precisa se preparar, deixe pelo menos o horário marcado.",
+      "q2b": "Para você, o encontro começa antes de se verem. Pesquisar e reservar também é carinho, então pode contar o quanto pensou nisso.",
+      "q3a": "Ao ver alguém mal, você procura um jeito de aliviar. Perguntar antes “quer ajuda ou quer que eu escute?” faz esse carinho chegar melhor.",
+      "q3b": "Você se senta ao lado da pessoa antes de olhar para o problema. As soluções podem esperar até ela recuperar o fôlego.",
+      "q4a": "Você escolheu o encontro lembrado pelo que foi dito, não pelo lugar. Há dias em que uma mesa tranquila basta.",
+      "q4b": "Você escolheu se mexer lado a lado em vez de sentar frente a frente. Rir por terem se perdido dura mais para você do que um discurso.",
+      "q5a": "Além de curtir o presente, você quer saber se olham para o mesmo lado. Puxar o assunto do futuro mostra que você vê isso durar.",
+      "q5b": "Você olha se vocês riram hoje, não as promessas distantes. Se perguntarem do futuro, diga que não está fugindo: você valoriza o agora.",
+      "q6a": "Você não quer terminar o dia de mal. Se a pessoa ainda não consegue falar, combinar quando já acalma você.",
+      "q6b": "Você prefere não deixar palavras ditas de cabeça quente. Mas a pessoa só vê o silêncio: avise quando vai voltar ao assunto.",
+      "q7a": "Você diz em vez de deixar que adivinhem. Junte uma coisa pela qual agradece e até a frase de sempre soa nova.",
+      "q7b": "Você mostra o que sente consertando e cuidando. Às vezes passa despercebido, então de vez em quando ponha em palavras também.",
+      "q8a": "Você fica em paz quando há um ritmo para se falarem e se verem. Pergunte às vezes se esse ritmo ainda é bom para os dois.",
+      "q8b": "Para você, deixar tempo livre um ao outro também é carinho. Para a liberdade não parecer distância, deixe o próximo encontro marcado.",
+      "q9a": "Mesmo gostando muito, você confere os motivos antes de agir. Conte também como pensou, não só a conclusão, e não vai soar frio.",
+      "q9b": "O coração decide e a explicação chega depois. Se perguntarem o porquê, basta começar pelo que você sentiu.",
+      "q10a": "Você espera mais pela conversa depois do filme do que pelo filme. Quer ouvir até o fim por que a pessoa pensa assim.",
+      "q10b": "Você gosta quando os dois são iniciantes. Não é fazer bem, é ter tentado: isso vira uma história só de vocês.",
+      "q11a": "Mesmo com frio na barriga, você imagina a vida a dois. Diga o que pode dar, além do que procura, e não vai parecer entrevista.",
+      "q11b": "Você confia mais na sensação de estarem juntos do que numa lista. Lembre qual gesto causou essa sensação e a escolha fica mais clara.",
+      "q12a": "Saber o que vem depois deixa você prestar atenção na pessoa. Um plano B para o dia em que tudo dá errado facilita ainda mais.",
+      "q12b": "Você procura outro caminho até diante de um restaurante fechado. Se a pessoa parecer cansada, escolha um lugar em vez de dizer “tanto faz”."
+    },
+    "odd": {
+      "S": "Você vinha escolhendo a conversa e o futuro; só esta resposta foi por viver o agora.",
+      "N": "Você vinha escolhendo fazer coisas a dois; só esta resposta foi pela conversa ou pelo futuro.",
+      "T": "Você vinha seguindo o sentimento; só aqui a cabeça ou as mãos foram na frente.",
+      "F": "Você vinha raciocinando e resolvendo; só aqui o sentimento foi na frente.",
+      "J": "Você vinha deixando em aberto; só esta resposta pediu algo definido.",
+      "P": "Você vinha deixando definido; só esta resposta deixou em aberto.",
+      "tieEI": "Foi o contrário da resposta do primeiro encontro e deixou E e I empatados em 1 a 1.",
+      "tieTF": "Foi o contrário da resposta de quando seu par está mal, e é uma das duas que deixaram T e F empatados em 2 a 2.",
+      "none": "Nenhuma resposta saiu da linha. As doze estão do mesmo lado das suas quatro letras."
+    },
+    "say": {
+      "aa": "Quando algo me machuca, quero conversar no mesmo dia. Se eu já vier com soluções, me diga “agora só me escuta”.",
+      "ab": "Quando algo me machuca, quero conversar no mesmo dia. Não é para brigar, é que quero ouvir primeiro como você se sente.",
+      "ba": "Se eu ficar em silêncio depois de uma briga, não é raiva: estou pensando em como resolver. Quando ficar claro, eu vou até você.",
+      "bb": "Depois de uma briga, vou pensar um pouco a sós. Quando eu voltar, antes de ver quem tinha razão, vou perguntar como você se sentiu.",
+      "q7a": "Vou dizer “te amo” muitas vezes, então me conte o que você gosta de ouvir também.",
+      "q7b": "Nos dias em que eu falar pouco, olhe o que eu fiz por você. É ali que está o que eu sinto."
+    },
+    "splitTitle": "Quanto a quanto ficou cada letra",
+    "whyTitle": "As respostas por trás deste resultado",
+    "moreTitle": "Ler o resto das suas respostas",
+    "oddTitle": "A resposta que saiu da linha",
+    "sayTitle": "Algo para dizer ao seu par",
+    "sayLead": "Vem de três respostas: como você briga, como consola e como mostra amor.",
+    "known": "Você escolheu só as letras, então não há respostas para ler. Responda às 12 perguntas para ver quanto a quanto ficou cada letra e o que a definiu.",
+    "knownCta": "Responder às 12 perguntas"
   }
 }

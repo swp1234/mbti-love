@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "MBTI aşk tarzı testi | DopaBrain",
+    "title": "MBTI Aşk Testi - Aşk tarzın ve partnerinle karşılaştırma | DopaBrain",
     "description": "Günlük 12 seçim, sevgiyi nasıl gösterdiğini ortaya koyar. Sonra partnerinin dört harfiyle karşılaştır.",
     "skipLink": "Ana içeriğe geç",
     "backHome": "DopaBrain’e dön"
@@ -25,10 +25,10 @@
     "q1b": "Onların benimle konuşmasını beklerim 😊",
     "q2": "Partnerimle buluşma planlarken...",
     "q2a": "Anlık karar veririm 🎲",
-    "q2b": "Önceden plan yapar ve hazırlanır 📋",
+    "q2b": "Önceden plan yapar, hazırlanırım 📋",
     "q3": "Partnerim zor bir dönemden geçerken...",
     "q3a": "Mantıklı çözümler sunarım 🧠",
-    "q3b": "Önce empati kurar ve duygularını rahatlatır 💕",
+    "q3b": "Önce empati kurar, duygularını rahatlatırım 💕",
     "q4": "İdeal buluşmam...",
     "q4a": "Birlikte derin sohbetler 💬",
     "q4b": "Birlikte eğlenceli aktiviteler 🏃",
@@ -52,9 +52,9 @@
     "q10b": "Birlikte yeni şeyler deneyimlemek 🎨",
     "q11": "Partner seçme kriterlerim...",
     "q11a": "Koşulları ve gelecek beklentilerini analiz ederim 🔍",
-    "q11b": "Duygulara ve hislere gore karar veririm 💓",
+    "q11b": "Duygulara ve hislere göre karar veririm 💓",
     "q12": "Buluşma tarzım...",
-    "q12a": "Plana gore hareket etmeyi tercih ederim 📅",
+    "q12a": "Plana göre hareket etmeyi tercih ederim 📅",
     "q12b": "Anın akışına uyarım 🌊"
   },
   "result": {
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Güvenilir destek",
-        "text": "Sevgini bozulanı onararak, zamanında gelerek ve sözünü tutarak gösterirsin."
+        "text": "Sevgini bozulanı onararak ve sözünü tutarak gösterirsin."
       },
       "NF": {
         "name": "Derin sohbet",
@@ -182,5 +182,105 @@
         "line": "Bağlanma stili testi"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Sözü ilk sen açar, günü ve yapılacakları belirler, birlikte harekete geçersin. Birini sevince bunu onun için yapabileceğin işe yarar bir şeye çevirmeye yatkınsın.",
+      "ESTP": "İlk adımı atarsın ama takvimi boş bırakırsın. Önce buluşup bir şey yapmak, sorun çıkarsa da orada çözmek sana yakın.",
+      "ESFJ": "Sözü ilk sen açar, ikinizin yapacağı şeyleri önceden hazırlarsın. Karşındakinin ruh hâline bakarsın ama planın net olmasını da seversin.",
+      "ESFP": "Gülümseyerek yaklaşır, o günün havasına uyarsın. Sıradaki plandan önce şu an ikinizin de eğlenip eğlenmediğine bakarsın.",
+      "ENTJ": "Sohbeti sen açar, gelecekle ilgili konuşmaları somut bir plana dökersin. Aşkta da yön ve nedenler açık olunca rahat edersin.",
+      "ENTP": "Sözü ilk sen açar, konu nereye sıçrarsa peşinden gidersin. Belli bir rota yerine bir fikri birlikte evirip çevirmek seni çeker.",
+      "ENFJ": "Sohbeti sen açar, karşındakinin ne hissettiğini sorarsın. Derin bir konuşmanın zamanını şansa bırakmaz, önceden ayırırsın.",
+      "ENFP": "İlk adımı atar, çabucak içten konulara gelirsin. Buluşmanın senaryosu yoktur; o gün nerede anlaşıyorsanız oraya gidersin.",
+      "ISTJ": "Öne çıkmak yerine karşındakinin söze girmesini beklersin. Buna karşılık verdiğin sözü ve yapacağım dediğin işi somut biçimde yerine getirirsin.",
+      "ISTP": "İzler, bekler, gerektiğinde harekete geçersin. Önceden yapılmış bir plandansa o an birlikte denemek sana daha rahat gelir.",
+      "ISFJ": "İlk adımı atmasan da ruh hâlini fark eder, birlikte yapacağınız bir şey hazırlarsın. İlgin planın içinde saklıdır.",
+      "ISFP": "Karşındakinin yaklaşmasını bekler, yan yana bir şey yaparken açılırsın. Programdan çok o günün hissine uyarsın.",
+      "INTJ": "Başta beklersin ama sohbet derinleşince bu değişir. Geleceği sakin sakin düşünür, bir düzene koymayı seversin.",
+      "INTP": "Karşındaki söze girince fikirlerin ortaya çıkar. Ne tarihi ne sonucu aceleye getirirsin; her şeyi tartan uzun sohbetleri seversin.",
+      "INFJ": "Öne çıkmaz, beklersin ama derin bir konuşmanın yerini kafanda çoktan kurmuşsundur. Hislere değer verir, verilen sözün net olmasını da seversin.",
+      "INFP": "Sessizce bekler, bir bağ hissedince derin konuları açarsın. Tarihten ve biçimden çok o anki içtenliğe uyarsın."
+    },
+    "clarity": {
+      "clear": "Dört harfin hepsinde yalnızca tek tarafın yanıtları var. On iki yanıt aynı şeyi söylüyor, bu çok net bir sonuç.",
+      "lean": "Berabere kalan harf yok ama öbür taraftan yanıtlar da var. Harfler belli, istisnalarıyla birlikte.",
+      "tieEI": "E ile I 1’e 1 berabere kaldı. Harfi ilk buluşma yanıtın belirledi, bu yüzden bu harfe biraz pay bırak.",
+      "tieTF": "T ile F 2’ye 2 berabere kaldı. Harfi, partnerin zorlandığında verdiğin yanıt belirledi, bu yüzden bu harfe biraz pay bırak.",
+      "tieBoth": "Hem E ile I hem de T ile F berabere kaldı. Dört harfinden ikisini daha önce verdiğin tek bir yanıt belirledi, yani kıl payı bir sonuç."
+    },
+    "split": {
+      "E2": "İlk buluşmada da kavgadan sonra da konuşmayı seçtin. Sessizlik uzamadan söze girersin.",
+      "I2": "İlk buluşmada beklemeyi, kavgadan sonra tek başına düşünmeyi seçtin. İki seferde de zaman sözden önce geldi.",
+      "E1": "Yeni tanıştığında söze ilk sen girersin ama kavgadan sonra tek başına düşünmeyi seçtin. Heyecanlıyken ve çatışırken farklı davranıyorsun.",
+      "I1": "İlk buluşmada beklersin ama çatışınca hemen konuşmak istersin. Sakin görünmen sorunları beklettiğin anlamına gelmiyor.",
+      "S3": "Buluşma, en önemli şey, birlikte yapılacaklar: her seferinde şimdi yaşamayı seçtin. Tereddütsüz bir S.",
+      "S2": "Birlikte bir şey yapmak öne geçti, sohbet ya da gelecek için de bir yanıt var. Tek yanıt değişse N olurdu.",
+      "N3": "Üç seferde de derin sohbeti ve geleceği seçtin. Ne yaptığınızdan çok ne konuştuğunuz aklında kalır.",
+      "N2": "Sohbet ve gelecek öne geçti, bugünün neşesi ya da bir deneyim için de bir yanıt var. Tek yanıt değişse S olurdu.",
+      "T4": "Teselli, sevgiyi gösterme, karar, partner seçimi: dört seferde de çözümü, mantığı ya da eylemi seçtin. Sağlam bir T.",
+      "T3": "Dört yanıttan üçü çözüm, mantık ya da eylemdi. Biri duyguya uydu, o yüzden sana hep mantıklı demek haksızlık olur.",
+      "T2": "İki yanıt akıldan, ikisi kalpten geldi. T olmasının tek nedeni, partnerin zorlandığında önce çözümü seçmen.",
+      "F4": "Teselli, sevgiyi gösterme, karar, partner seçimi: dört seferde de duyguyu seçtin. Sağlam bir F.",
+      "F3": "Dört yanıttan üçü duyguya uydu. Biri tarttı ya da harekete geçti, yani yalnızca duyguyla hareket etmiyorsun.",
+      "F2": "İki yanıt kalpten, ikisi akıldan geldi. F olmasının tek nedeni, partnerin zorlandığında önce empatiyi seçmen.",
+      "J3": "Buluşmaya hazırlık, o günün akışı, ilişkinin biçimi: üç seferde de belli olanı seçtin.",
+      "J2": "Belli olan öne geçti ama üç yanıttan biri açık bıraktı. Planın değişmesinin sorun olmadığı bir köşesi olan bir J.",
+      "P3": "Buluşmaya hazırlık, o günün akışı, ilişkinin biçimi: üç seferde de açık bırakmayı seçtin.",
+      "P2": "Açık bırakmak öne geçti ama üç yanıttan biri belli olanı istedi. Yine de kesinleşsin istediği bir şey olan bir P."
+    },
+    "answer": {
+      "q1a": "Tuhaf sessizliği öylece bırakmazsın. Karşındaki rahatlar ama ortamı kollarken kendi hikâyen arada kaynayabilir.",
+      "q1b": "Önce karşındakinin temposuna bakarsın. Bir gülümseme ya da kısa bir soru, beklemenin ilgisizlik olmadığını anlatır.",
+      "q2a": "Hazır rotadan çok buluşunca akla gelene güvenirsin. Karşındakinin hazırlanmaya vakti gerekiyorsa en azından saati belirle.",
+      "q2b": "Senin için buluşma, buluşmadan önce başlar. Araştırmaya ve yer ayırtmaya giden zaman da sevgidir, bunu söyleyebilirsin.",
+      "q3a": "Birini zorlanırken görünce yükünü hafifletmenin yolunu ararsın. Önce “yardım mı edeyim, dinleyeyim mi?” diye sorarsan bu ilgi daha iyi ulaşır.",
+      "q3b": "Soruna bakmadan önce insanın yanına oturursun. Çözümler, o biraz nefes alana kadar bekleyebilir.",
+      "q4a": "Gidilen yerle değil, konuşulanlarla hatırlanan buluşmayı seçtin. Bazı günler sakin bir masa yeter.",
+      "q4b": "Karşılıklı oturmak yerine yan yana hareket etmeyi seçtin. Birlikte kaybolup gülmek sende uzun sözlerden daha çok kalır.",
+      "q5a": "Bugünün tadının yanında aynı yöne bakıp bakmadığınızı da merak edersin. Geleceği açman, bu ilişkiyi uzun gördüğünü gösterir.",
+      "q5b": "Uzak sözlere değil, bugün ikinizin gülüp gülmediğine bakarsın. Geleceği sorarsa kaçmadığını, şimdiye değer verdiğini söyle.",
+      "q6a": "Günü küs bitirmek istemezsin. Karşındaki henüz hazır değilse ne zaman konuşacağınızı kararlaştırmak bile seni rahatlatır.",
+      "q6b": "Öfkeyle söylenmiş sözler kalsın istemezsin. Ama karşındaki yalnızca sessizliği görür; konuya ne zaman döneceğini söyle.",
+      "q7a": "Tahmin ettirmez, söylersin. Minnet duyduğun bir şeyi eklersen sık söylediğin söz bile yeni gelir.",
+      "q7b": "Sevgini onararak ve ilgilenerek gösterirsin. Bazen fark edilmeyebilir, arada bir söze de dök.",
+      "q8a": "Arama ve görüşme düzeni aşağı yukarı belli olunca için rahat eder. Bu düzenin ikinize de iyi gelip gelmediğini ara sıra sor.",
+      "q8b": "Birbirinize boş zaman bırakmayı da sevgi sayarsın. Özgürlük mesafe gibi görünmesin diye bir sonraki buluşmanın gününü belirle.",
+      "q9a": "Ne kadar seversen sev, adım atmadan önce nedenlerini tartarsın. Yalnızca sonucu değil nasıl düşündüğünü de anlatırsan soğuk gelmez.",
+      "q9b": "Önce kalbin karar verir, açıklama sonra gelir. Nedenini sorarlarsa o an ne hissettiğinden başlaman yeter.",
+      "q10a": "Filmden çok film sonrası sohbeti beklersin. Karşındakinin neden öyle düşündüğünü sonuna kadar dinlemek istersin.",
+      "q10b": "İkinizin de acemi olduğu şeyleri seversin. İyi yapmak değil, birlikte denemiş olmak yalnızca size ait bir hikâye olur.",
+      "q11a": "Heyecanlıyken bile birlikte yaşamanın nasıl olacağını düşünürsün. İstediklerin kadar verebileceklerini de söylersen karşındaki sınavda gibi hissetmez.",
+      "q11b": "Koşul listesinden çok yan yanayken hissettiğine güvenirsin. O hissi hangi davranışın uyandırdığını hatırlarsan seçimin netleşir.",
+      "q12a": "Sırada ne olduğunu bilince karşındakine odaklanabilirsin. İşlerin ters gittiği gün için bir B planı daha da rahatlatır.",
+      "q12b": "Kapalı bir restoranın önünde bile başka yol ararsın. Karşındaki yorgun görünüyorsa “fark etmez” demek yerine bir yer seç."
+    },
+    "odd": {
+      "S": "Hep sohbeti ve geleceği seçiyordun; yalnızca bu yanıt şimdi yaşamaktan yanaydı.",
+      "N": "Hep birlikte bir şey yapmayı seçiyordun; yalnızca bu yanıt sohbetten ya da gelecekten yanaydı.",
+      "T": "Hep duyguya uyuyordun; yalnızca burada aklın ya da ellerin önce davrandı.",
+      "F": "Hep tartıp çözüyordun; yalnızca burada duygu önce geldi.",
+      "J": "Hep açık bırakıyordun; yalnızca bu yanıt belli bir şey istedi.",
+      "P": "Hep belirliyordun; yalnızca bu yanıt açık bıraktı.",
+      "tieEI": "İlk buluşma yanıtının tersiydi ve E ile I’yı 1’e 1 berabere bıraktı.",
+      "tieTF": "Partnerin zorlandığında verdiğin yanıtın tersiydi ve T ile F’yi 2’ye 2 berabere bırakan iki yanıttan biri.",
+      "none": "Akışın dışına çıkan yanıt yok. On iki yanıtın hepsi dört harfinle aynı tarafta."
+    },
+    "say": {
+      "aa": "Bir şeye kırılırsam aynı gün konuşmak istiyorum. Hemen çözüme atlarsam bana “şimdi sadece dinle” de.",
+      "ab": "Bir şeye kırılırsam aynı gün konuşmak istiyorum. Tartışmak için değil, önce senin ne hissettiğini duymak için.",
+      "ba": "Kavgadan sonra susarsam kızgın değilim, nasıl düzelteceğimizi düşünüyorum. Netleşince ben gelip konuşacağım.",
+      "bb": "Kavgadan sonra biraz tek başıma düşüneceğim. Dönünce kimin haklı olduğundan önce ne hissettiğini soracağım.",
+      "q7a": "Sana sık sık “seni seviyorum” diyeceğim, sen de duymayı sevdiğin sözleri bana söyle.",
+      "q7b": "Az konuştuğum günlerde senin için yaptıklarıma bak. Sevgim orada."
+    },
+    "splitTitle": "Her harf kaça kaç çıktı",
+    "whyTitle": "Bu sonucu oluşturan yanıtlar",
+    "moreTitle": "Diğer yanıtlarını da oku",
+    "oddTitle": "Akışın dışına çıkan yanıt",
+    "sayTitle": "Partnerine söyleyebileceğin bir söz",
+    "sayLead": "Üç yanıtından seçildi: kavga ederken, o zorlanırken ve sevgini gösterirken.",
+    "known": "Harfleri doğrudan seçtiğin için okunacak yanıt yok. Her harfin kaça kaç çıktığını ve onu hangi yanıtların belirlediğini görmek için 12 soruyu yanıtla.",
+    "knownCta": "12 soruyu yanıtla"
   }
 }

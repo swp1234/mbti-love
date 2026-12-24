@@ -19,7 +19,7 @@
   <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261225">
+  <link rel="stylesheet" href="css/style.css?v=20261225b">
   <title>MBTI Love Style Test: 12 Everyday Choices | DopaBrain</title>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebApplication","name":"MBTI Love Style Test","applicationCategory":"LifestyleApplication","description":"A 12-question author-created reflection on four relationship-preference axes. It is not an official MBTI assessment or compatibility score.","url":"https://dopabrain.com/mbti-love/","operatingSystem":"All","inLanguage":["ko","en","zh","hi","ru","ja","es","pt","id","tr","de","fr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DopaBrain","url":"https://dopabrain.com/","sameAs":["https://github.com/swp1234","https://dev.to/woodori1234max","https://disquiet.io/products/dopabrain"]}}
@@ -75,12 +75,29 @@
         <p class="letter-code"><span data-i18n="v2.letters">Your four letters</span> <strong id="r-type">----</strong></p>
         <h2 id="style-name" class="style-name"></h2>
         <p id="style-text" class="style-text"></p>
+        <div id="core-reading" class="core-reading" data-answer-reading><p id="core-text"></p><p id="core-clarity"></p></div>
         <div class="actions"><button id="share-page" class="primary" type="button" data-i18n="actions.share">Send this test</button><button id="save-card" class="secondary" type="button" data-i18n="v2.save">Save as a picture</button></div>
         <p id="share-status" class="status" role="status"></p>
       </article>
+      <section id="known-note" class="card" hidden>
+        <p data-i18n="reading.known">You picked the letters directly, so there are no answers to read. Take the 12 questions to see how close each letter was and which answers decided it.</p>
+        <button id="known-start" class="secondary wide" type="button" data-i18n="reading.knownCta">Answer the 12 questions</button>
+      </section>
       <section class="card">
-        <h2 data-i18n="v2.how">How it shows in love</h2>
+        <h2 id="axis-title">How it shows in love</h2>
         <div id="axis-list" class="axis-list"></div>
+      </section>
+      <section id="answers-card" class="card" data-answer-reading>
+        <h2 data-i18n="reading.whyTitle">The answers behind this result</h2>
+        <div id="why-list"></div>
+        <h2 class="sub" data-i18n="reading.oddTitle">The answer that broke the pattern</h2>
+        <div id="odd-answer"></div>
+        <details id="more-answers" class="more"><summary data-i18n="reading.moreTitle">Read the rest of your answers</summary><div id="more-list"></div></details>
+      </section>
+      <section id="say-card" class="card" data-answer-reading>
+        <h2 data-i18n="reading.sayTitle">Something to say to your partner</h2>
+        <blockquote id="say-text" class="say"></blockquote>
+        <p data-i18n="reading.sayLead">Chosen from three answers: how you argue, how you comfort and how you show love.</p>
       </section>
       <section class="card">
         <h2 id="pair-title" data-i18n="v2.pair">Compare with your partner</h2>
@@ -102,7 +119,7 @@
   </main>
   <dialog id="card-dialog" class="card-dialog" aria-labelledby="card-hold"><img id="card-image" alt=""><p id="card-hold" data-i18n="v2.hold">Press and hold the picture to save it.</p><button id="card-close" class="secondary wide" type="button" data-i18n="v2.close">Close</button></dialog>
   <footer><a href="/portal/" data-i18n="app.backHome">Back to DopaBrain</a></footer>
-  <script src="js/i18n.js"></script><script src="js/data.js"></script><script src="js/scenes.js"></script><script src="js/app.js?v=20261225"></script>
+  <script src="js/i18n.js"></script><script src="js/data.js"></script><script src="js/scenes.js"></script><script src="js/reading.js?v=20261225b"></script><script src="js/app.js?v=20261225b"></script>
   <script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
 </body>
 </html>

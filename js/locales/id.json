@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Tes gaya cinta MBTI | DopaBrain",
+    "title": "Tes MBTI Cinta - Gaya Cintamu dan Perbandingan dengan Pasangan | DopaBrain",
     "description": "12 pilihan sehari-hari menunjukkan caramu memberi cinta. Lalu bandingkan dengan empat huruf pasanganmu.",
     "skipLink": "Lewati ke konten utama",
     "backHome": "Kembali ke DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Bantuan yang bisa diandalkan",
-        "text": "Kamu menunjukkan cinta dengan memperbaiki yang rusak, datang tepat waktu, dan menepati janji."
+        "text": "Kamu menunjukkan cinta dengan memperbaiki yang rusak dan menepati janji."
       },
       "NF": {
         "name": "Obrolan mendalam",
@@ -182,5 +182,105 @@
         "line": "Tes gaya kelekatan"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Kamu membuka obrolan, menentukan hari, lalu bergerak bersama. Saat suka seseorang, kamu cenderung mengubahnya jadi hal berguna yang bisa kamu lakukan untuknya.",
+      "ESTP": "Kamu mendekat duluan, tapi jadwalmu dibiarkan kosong. Bertemu dan lakukan sesuatu dulu; kalau ada masalah, dibereskan saat itu juga.",
+      "ESFJ": "Kamu membuka obrolan dan menyiapkan hal untuk dilakukan berdua. Kamu memperhatikan suasana hatinya, tapi tetap suka janji yang jelas.",
+      "ESFP": "Kamu mendekat sambil tersenyum dan mengikuti suasana hari itu. Sebelum rencana berikutnya, kamu melihat dulu apakah kalian sedang senang.",
+      "ENTJ": "Kamu membuka obrolan dan mengubah cerita tentang masa depan jadi rencana nyata. Dalam cinta pun, kamu nyaman saat arah dan alasannya jelas.",
+      "ENTP": "Kamu bicara duluan dan mengikuti obrolan ke mana pun melompat. Mengutak-atik ide berdua lebih menarik bagimu daripada rute yang sudah pasti.",
+      "ENFJ": "Kamu membuka obrolan dan menanyakan perasaannya. Waktu untuk bicara dari hati kamu sisihkan, bukan kamu serahkan pada kebetulan.",
+      "ENFP": "Kamu mendekat duluan dan cepat sampai ke cerita pribadi. Kencannya tanpa naskah; kamu bergerak ke arah yang terasa nyambung hari itu.",
+      "ISTJ": "Kamu lebih suka menunggu dia bicara daripada maju duluan. Sebagai gantinya, janji dan hal yang kamu sanggupi kamu tepati dengan nyata.",
+      "ISTP": "Kamu mengamati, menunggu, lalu bergerak saat dibutuhkan. Mencoba dan membereskan sambil jalan lebih nyaman bagimu daripada rencana dari awal.",
+      "ISFJ": "Kamu mungkin tidak maju duluan, tapi kamu peka pada suasana hatinya dan menyiapkan kegiatan berdua. Perhatianmu ada di dalam rencana itu.",
+      "ISFP": "Kamu menunggu dia mendekat, lalu membuka diri sambil melakukan sesuatu bersama. Rasa hari itu lebih kamu ikuti daripada jadwal.",
+      "INTJ": "Awalnya kamu menunggu, tapi berubah saat obrolan makin dalam. Kamu memikirkan masa depan dengan tenang dan suka menatanya jadi rencana.",
+      "INTP": "Begitu dia membuka obrolan, isi pikiranmu keluar. Kamu tidak buru-buru menetapkan tanggal atau kesimpulan; kamu suka obrolan panjang yang menimbang banyak hal.",
+      "INFJ": "Kamu menunggu, bukan maju duluan, tapi sudah membayangkan tempat untuk bicara dari hati. Perasaan penting bagimu, begitu juga janji yang jelas.",
+      "INFP": "Kamu menunggu dengan tenang, lalu bicara yang dalam saat merasa nyambung. Ketulusan saat itu lebih berarti daripada tanggal atau formalitas."
+    },
+    "clarity": {
+      "clear": "Keempat huruf hanya mendapat jawaban dari satu sisi. Dua belas jawaban bercerita hal yang sama, jadi hasil ini sangat jelas.",
+      "lean": "Tidak ada huruf yang seri, tapi ada jawaban dari sisi lain. Hurufnya sudah pasti, dengan pengecualian.",
+      "tieEI": "E dan I seri 1 banding 1. Jawabanmu soal kencan pertama yang menentukan hurufnya, jadi jangan dipegang terlalu erat.",
+      "tieTF": "T dan F seri 2 banding 2. Jawabanmu saat pasangan sedang sulit yang menentukan hurufnya, jadi jangan dipegang terlalu erat.",
+      "tieBoth": "E dan I seri, begitu juga T dan F. Dua dari empat hurufmu ditentukan oleh satu jawaban yang lebih awal, jadi hasilnya tipis sekali."
+    },
+    "split": {
+      "E2": "Di kencan pertama maupun setelah bertengkar, kamu memilih bicara. Kamu membuka mulut sebelum diam jadi terlalu lama.",
+      "I2": "Di kencan pertama kamu memilih menunggu, setelah bertengkar kamu memilih berpikir sendiri. Dua kali, waktu datang sebelum kata-kata.",
+      "E1": "Kamu bicara duluan saat baru bertemu, tapi setelah bertengkar memilih berpikir sendiri. Sikapmu berbeda saat berdebar dan saat berselisih.",
+      "I1": "Di kencan pertama kamu menunggu, tapi saat berselisih ingin langsung bicara. Terlihat tenang bukan berarti kamu membiarkan masalah.",
+      "S3": "Kencan, hal terpenting, kegiatan berdua: setiap kali kamu memilih menikmatinya sekarang. S tanpa ragu.",
+      "S2": "Melakukan sesuatu berdua lebih unggul, dengan satu jawaban untuk obrolan atau masa depan. Satu jawaban berubah, hurufnya jadi N.",
+      "N3": "Tiga kali kamu memilih obrolan mendalam dan masa depan. Yang membekas adalah apa yang dibicarakan, bukan apa yang dilakukan.",
+      "N2": "Obrolan dan masa depan lebih unggul, dengan satu jawaban untuk kegembiraan saat ini atau pengalaman. Satu jawaban berubah, hurufnya jadi S.",
+      "T4": "Menghibur, menunjukkan cinta, memutuskan, memilih pasangan: empat kali kamu memilih solusi, penalaran, atau tindakan. T yang mantap.",
+      "T3": "Tiga dari empat jawaban soal solusi, penalaran, atau tindakan. Yang satu lagi mengikuti perasaan, jadi kurang adil kalau kamu disebut selalu rasional.",
+      "T2": "Dua jawaban datang dari kepala dan dua dari hati. Jadi T hanya karena kamu memilih solusi lebih dulu saat pasangan sedang sulit.",
+      "F4": "Menghibur, menunjukkan cinta, memutuskan, memilih pasangan: empat kali kamu memilih perasaan. F yang mantap.",
+      "F3": "Tiga dari empat jawaban mengikuti perasaan. Yang satu lagi menimbang atau bertindak, jadi kamu tidak bergerak dengan emosi saja.",
+      "F2": "Dua jawaban datang dari hati dan dua dari kepala. Jadi F hanya karena kamu memilih empati lebih dulu saat pasangan sedang sulit.",
+      "J3": "Menyiapkan kencan, menjalaninya, bentuk hubungan: tiga kali kamu lebih nyaman dengan yang sudah pasti.",
+      "J2": "Yang pasti lebih unggul, tapi satu dari tiga jawaban membiarkannya longgar. J dengan satu sudut yang tidak apa-apa kalau rencana berubah.",
+      "P3": "Menyiapkan kencan, menjalaninya, bentuk hubungan: tiga kali kamu memilih membiarkannya terbuka.",
+      "P2": "Yang terbuka lebih unggul, tapi satu dari tiga jawaban meminta kepastian. P dengan satu hal yang tetap ingin kamu sepakati."
+    },
+    "answer": {
+      "q1a": "Kamu tidak membiarkan suasana canggung. Dia jadi santai, tapi karena sibuk menjaga suasana, ceritamu sendiri bisa terlewat.",
+      "q1b": "Kamu melihat ritmenya dulu. Senyum atau satu pertanyaan pendek memberi tahu bahwa menunggu bukan berarti tidak tertarik.",
+      "q2a": "Kamu percaya pada ide yang muncul saat bertemu. Kalau dia butuh waktu bersiap, setidaknya tentukan jam bertemunya.",
+      "q2b": "Bagimu kencan dimulai sebelum bertemu. Waktu mencari dan memesan juga bentuk sayang, jadi boleh saja kamu ceritakan.",
+      "q3a": "Saat melihat dia kesulitan, kamu mencari cara meringankannya. Tanya dulu “mau dibantu atau didengarkan?”, supaya niat baikmu sampai.",
+      "q3b": "Kamu duduk di sampingnya sebelum melihat masalahnya. Solusi bisa menunggu sampai napasnya kembali tenang.",
+      "q4a": "Kamu memilih kencan yang diingat karena obrolannya, bukan tempatnya. Ada hari ketika satu meja yang tenang sudah cukup.",
+      "q4b": "Kamu memilih bergerak berdampingan daripada duduk berhadapan. Tersesat sambil tertawa lebih lama membekas bagimu daripada kata-kata panjang.",
+      "q5a": "Selain senang saat ini, kamu ingin tahu apakah kalian melihat ke arah yang sama. Membicarakan masa depan tandanya kamu melihat hubungan ini panjang.",
+      "q5b": "Kamu melihat apakah hari ini kalian tertawa, bukan janji yang jauh. Kalau ditanya soal masa depan, bilang kamu tidak menghindar, kamu menghargai saat ini.",
+      "q6a": "Kamu tidak mau menutup hari dengan suasana dingin. Kalau dia belum siap, menyepakati kapan bicara saja sudah menenangkanmu.",
+      "q6b": "Kamu tidak mau meninggalkan kata-kata yang keluar saat marah. Tapi dia hanya melihat diammu, jadi beri tahu kapan kamu akan kembali bicara.",
+      "q7a": "Kamu mengatakannya, tidak membiarkan dia menebak. Tambahkan satu hal yang kamu syukuri, kalimat yang sering pun terdengar baru.",
+      "q7b": "Kamu menunjukkan sayang dengan memperbaiki dan mengurus sesuatu. Kadang tidak terlihat, jadi sesekali ucapkan juga.",
+      "q8a": "Kamu tenang saat waktu berkabar dan bertemu kurang lebih teratur. Sesekali tanyakan apakah ritme itu masih nyaman untuk kalian berdua.",
+      "q8b": "Bagimu, memberi waktu bebas juga bentuk sayang. Supaya kebebasan tidak terlihat seperti jarak, tentukan satu tanggal bertemu berikutnya.",
+      "q9a": "Sesuka apa pun, kamu memeriksa alasannya sebelum bergerak. Ceritakan juga cara kamu menimbangnya, supaya tidak terdengar dingin.",
+      "q9b": "Hatimu memutuskan dulu, penjelasannya menyusul. Kalau ditanya kenapa, mulai saja dari apa yang kamu rasakan.",
+      "q10a": "Kamu lebih menunggu obrolan setelah film daripada filmnya. Kamu ingin mendengar sampai selesai kenapa dia berpikir begitu.",
+      "q10b": "Kamu suka saat kalian sama-sama pemula. Bukan soal mahir, tapi pernah mencobanya berdua jadi cerita milik kalian.",
+      "q11a": "Meski berdebar, kamu membayangkan hidup bersama juga. Sebutkan apa yang bisa kamu beri, bukan hanya yang kamu cari, supaya dia tidak merasa dinilai.",
+      "q11b": "Kamu lebih percaya rasa saat bersama daripada daftar syarat. Ingat tindakannya yang mana yang memunculkan rasa itu, pilihanmu jadi lebih jelas.",
+      "q12a": "Tahu apa yang berikutnya membuatmu bisa fokus padanya. Rencana cadangan untuk hari yang berantakan akan membuatnya lebih ringan.",
+      "q12b": "Kamu mencari jalan lain bahkan di depan restoran yang tutup. Saat dia tampak lelah, pilihkan satu tempat daripada bilang “terserah”."
+    },
+    "odd": {
+      "S": "Kamu terus memilih obrolan dan masa depan; hanya jawaban ini yang memilih menikmati saat ini.",
+      "N": "Kamu terus memilih melakukan sesuatu berdua; hanya jawaban ini yang memilih obrolan atau masa depan.",
+      "T": "Kamu terus mengikuti perasaan; hanya di sini kepala atau tanganmu bergerak duluan.",
+      "F": "Kamu terus menimbang dan mencari solusi; hanya di sini perasaan yang duluan.",
+      "J": "Kamu terus membiarkannya terbuka; hanya jawaban ini yang meminta kepastian.",
+      "P": "Kamu terus memilih yang pasti; hanya jawaban ini yang membiarkannya terbuka.",
+      "tieEI": "Jawaban ini kebalikan dari jawaban kencan pertama dan membuat E dan I seri 1 banding 1.",
+      "tieTF": "Jawaban ini kebalikan dari jawaban saat pasangan sedang sulit, salah satu dari dua yang membuat T dan F seri 2 banding 2.",
+      "none": "Tidak ada jawaban yang keluar dari pola. Kedua belasnya ada di sisi yang sama dengan empat hurufmu."
+    },
+    "say": {
+      "aa": "Kalau ada yang mengganjal, aku ingin membicarakannya hari itu juga. Kalau aku langsung kasih solusi, bilang saja “dengarkan dulu”.",
+      "ab": "Kalau ada yang mengganjal, aku ingin membicarakannya hari itu juga. Bukan mau berdebat, aku ingin dengar perasaanmu dulu.",
+      "ba": "Kalau aku diam setelah kita bertengkar, itu bukan marah, aku sedang memikirkan jalan keluarnya. Kalau sudah jelas, aku yang akan bicara duluan.",
+      "bb": "Setelah bertengkar, aku mau berpikir sendiri sebentar. Waktu kembali, sebelum soal siapa yang benar, aku akan tanya perasaanmu.",
+      "q7a": "Aku akan sering bilang “aku cinta kamu”, jadi kasih tahu juga kata-kata yang ingin kamu dengar.",
+      "q7b": "Di hari aku sedikit bicara, lihat apa yang kulakukan untukmu. Perasaanku ada di situ."
+    },
+    "splitTitle": "Berapa banding berapa tiap huruf",
+    "whyTitle": "Jawaban di balik hasil ini",
+    "moreTitle": "Baca jawabanmu yang lain",
+    "oddTitle": "Jawaban yang keluar dari pola",
+    "sayTitle": "Kalimat untuk pasanganmu",
+    "sayLead": "Dipilih dari tiga jawaban: saat bertengkar, saat dia kesulitan, dan saat menunjukkan cinta.",
+    "known": "Kamu memilih hurufnya langsung, jadi tidak ada jawaban untuk dibaca. Jawab 12 pertanyaan untuk melihat berapa banding berapa tiap huruf dan jawaban mana yang menentukannya.",
+    "knownCta": "Jawab 12 pertanyaan"
   }
 }

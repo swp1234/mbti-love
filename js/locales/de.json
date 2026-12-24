@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "MBTI-Liebesstil-Test | DopaBrain",
+    "title": "MBTI-Liebestest - Dein Liebesstil und der Vergleich zu zweit | DopaBrain",
     "description": "12 alltägliche Entscheidungen zeigen, wie du Liebe gibst. Vergleiche danach mit den vier Buchstaben deines Lieblingsmenschen.",
     "skipLink": "Zum Inhalt springen",
     "backHome": "Zurück zu DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Verlässliche Hilfe",
-        "text": "Du zeigst Liebe, indem du Kaputtes reparierst, pünktlich bist und Versprechen hältst."
+        "text": "Du zeigst Liebe, indem du Kaputtes reparierst und Versprechen hältst."
       },
       "NF": {
         "name": "Tiefe Gespräche",
@@ -182,5 +182,105 @@
         "line": "Bindungsstil-Test"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Du sprichst zuerst, legst Tag und Vorhaben fest, und dann geht es zu zweit los. Zuneigung wird bei dir eher zu etwas Nützlichem, das du für den anderen Menschen tun kannst.",
+      "ESTP": "Du machst den ersten Schritt, lässt den Kalender aber leer. Erst treffen und etwas unternehmen, Probleme löst ihr an Ort und Stelle.",
+      "ESFJ": "Du sprichst zuerst und bereitest vor, was ihr zu zweit machen könnt. Du achtest auf die Stimmung und magst es trotzdem, wenn die Verabredung feststeht.",
+      "ESFP": "Du gehst lächelnd auf Menschen zu und folgst der Laune des Tages. Ob ihr jetzt Spaß habt, kommt vor dem nächsten Plan.",
+      "ENTJ": "Du eröffnest das Gespräch und machst aus Zukunftsträumen einen konkreten Plan. Auch in der Liebe ist dir wohl, wenn Richtung und Gründe klar sind.",
+      "ENTP": "Du sprichst zuerst und gehst mit, wohin das Gespräch auch springt. Eine Idee zu zweit auseinanderzunehmen reizt dich mehr als eine feste Route.",
+      "ENFJ": "Du eröffnest das Gespräch und fragst nach den Gefühlen. Zeit für ein tiefes Gespräch planst du ein, statt sie dem Zufall zu überlassen.",
+      "ENFP": "Du machst den ersten Schritt und bist schnell bei persönlichen Themen. Das Date hat kein Drehbuch: Du gehst dahin, wo es an dem Tag zwischen euch stimmt.",
+      "ISTJ": "Statt vorzupreschen, wartest du, bis man dich anspricht. Dafür hältst du ganz konkret ein, was abgemacht ist: eine leise Art zu lieben.",
+      "ISTP": "Du beobachtest, wartest und handelst, wenn es darauf ankommt. Dinge spontan auszuprobieren liegt dir mehr als ein Plan im Voraus.",
+      "ISFJ": "Du gehst vielleicht nicht zuerst los, bemerkst aber Stimmungen und bereitest etwas für euch vor. Deine Fürsorge steckt im Plan.",
+      "ISFP": "Du wartest, bis jemand auf dich zukommt, und öffnest dich, während ihr nebeneinander etwas tut. Das Gefühl des Tages zählt mehr als der Zeitplan.",
+      "INTJ": "Am Anfang wartest du ab, doch das ändert sich, wenn das Gespräch tief wird. Du denkst in Ruhe über eure Zukunft nach und ordnest sie gern zu einem Plan.",
+      "INTP": "Spricht dich jemand an, kommen deine Gedanken in Gang. Weder Termin noch Fazit müssen schnell feststehen: Du magst lange Gespräche, die alles abwägen.",
+      "INFJ": "Du wartest lieber, hast den Ort für ein tiefes Gespräch aber schon im Kopf. Gefühle sind dir wichtig, klare Verabredungen auch.",
+      "INFP": "Du wartest still und sprichst Tiefes an, sobald du eine Verbindung spürst. Was im Moment ehrlich ist, zählt mehr als Termine oder Formen."
+    },
+    "clarity": {
+      "clear": "Bei allen vier Buchstaben kamen nur Antworten von einer Seite. Zwölf Antworten erzählen dasselbe, das Ergebnis ist sehr klar.",
+      "lean": "Kein Buchstabe stand unentschieden, aber einige Antworten gingen in die andere Richtung. Die Buchstaben stehen fest, mit Ausnahmen.",
+      "tieEI": "E und I standen 1 zu 1. Deine Antwort zum ersten Date hat entschieden, also nimm diesen Buchstaben locker.",
+      "tieTF": "T und F standen 2 zu 2. Deine Antwort zu einer schweren Zeit deines Partners hat entschieden, also nimm diesen Buchstaben locker.",
+      "tieBoth": "E und I standen gleich, T und F auch. Zwei deiner vier Buchstaben hat je eine frühere Antwort entschieden: ein sehr knappes Ergebnis."
+    },
+    "split": {
+      "E2": "Beim ersten Date und im Konflikt hast du das Reden gewählt. Du sagst etwas, bevor die Stille lang wird.",
+      "I2": "Beim ersten Date wartest du, im Konflikt denkst du erst allein nach. Beide Male kam die Zeit vor den Worten.",
+      "E1": "Beim Kennenlernen sprichst du zuerst, im Konflikt hast du Zeit allein gewählt. Wenn es knistert, bist du anders, als wenn es kracht.",
+      "I1": "Beim ersten Date wartest du, im Konflikt willst du sofort reden. Dass du ruhig wirkst, heißt nicht, dass du Probleme liegen lässt.",
+      "S3": "Das Date, das Wichtigste, die gemeinsamen Pläne: Jedes Mal hast du das Erleben im Jetzt gewählt. Ein S ohne Zögern.",
+      "S2": "Gemeinsames Tun lag vorn, eine Antwort ging an Gespräch oder Zukunft. Mit einer anderen Antwort wäre es ein N.",
+      "N3": "Dreimal hast du tiefe Gespräche und die Zukunft gewählt. Dir bleibt eher, was ihr gesagt habt, als was ihr gemacht habt.",
+      "N2": "Gespräch und Zukunft lagen vorn, eine Antwort ging an die Freude im Jetzt oder ans Erleben. Mit einer anderen Antwort wäre es ein S.",
+      "T4": "Trösten, Liebe zeigen, entscheiden, jemanden wählen: Viermal ging es bei dir ums Lösen, Abwägen oder Handeln. Ein festes T.",
+      "T3": "Drei von vier Antworten gingen ans Lösen, Abwägen oder Handeln. Eine folgte dem Gefühl, „immer rational“ träfe es also nicht.",
+      "T2": "Zwei Antworten kamen aus dem Kopf, zwei aus dem Herzen. Ein T ist es nur, weil du in einer schweren Zeit zuerst zur Lösung gegriffen hast.",
+      "F4": "Trösten, Liebe zeigen, entscheiden, jemanden wählen: Viermal hast du dich fürs Gefühl entschieden. Ein festes F.",
+      "F3": "Drei von vier Antworten folgten dem Gefühl. Eine wog ab oder handelte, du gehst also nicht nur nach Emotionen.",
+      "F2": "Zwei Antworten kamen aus dem Herzen, zwei aus dem Kopf. Ein F ist es nur, weil du in einer schweren Zeit zuerst Mitgefühl gewählt hast.",
+      "J3": "Vorbereitung, Ablauf des Dates, Form der Beziehung: Dreimal war dir lieber, wenn es feststeht.",
+      "J2": "Das Feste lag vorn, doch eine von drei Antworten ließ Raum. Ein J mit einer Ecke, in der Planänderungen nicht stören.",
+      "P3": "Vorbereitung, Ablauf des Dates, Form der Beziehung: Dreimal hast du es lieber offengelassen.",
+      "P2": "Das Offene lag vorn, doch eine von drei Antworten wollte etwas Festes. Ein P mit einer Sache, die trotzdem klar sein soll."
+    },
+    "answer": {
+      "q1a": "Peinliche Stille lässt du nicht einfach stehen. Die andere Person entspannt sich, nur gerät vor lauter Stimmungspflege leicht deine eigene Geschichte unter den Tisch.",
+      "q1b": "Du achtest zuerst auf das Tempo der anderen Person. Ein Lächeln oder eine kurze Frage zeigt, dass Warten kein Desinteresse ist.",
+      "q2a": "Du vertraust dem, was euch beim Treffen einfällt. Braucht die andere Person Vorlauf, legt wenigstens die Uhrzeit fest.",
+      "q2b": "Für dich beginnt das Date vor dem Treffen. Suchen und Reservieren ist auch Zuneigung, du darfst also ruhig davon erzählen.",
+      "q3a": "Wenn es jemandem schlecht geht, suchst du, was es leichter macht. Frag erst „Helfen oder zuhören?“, dann kommt deine Fürsorge besser an.",
+      "q3b": "Du setzt dich erst neben den Menschen, dann schaust du auf das Problem. Lösungen haben Zeit, bis wieder Luft zum Atmen da ist.",
+      "q4a": "Du hast das Date gewählt, das wegen der Worte in Erinnerung bleibt und nicht wegen des Ortes. An manchen Tagen reicht ein ruhiger Tisch.",
+      "q4b": "Du bewegst dich lieber Seite an Seite, als euch gegenüberzusitzen. Zusammen verlaufen und lachen bleibt dir länger als eine lange Rede.",
+      "q5a": "Neben der Freude am Jetzt willst du wissen, ob ihr in dieselbe Richtung schaut. Sprichst du die Zukunft an, siehst du etwas Langes in euch.",
+      "q5b": "Du schaust, ob ihr heute gelacht habt, nicht auf ferne Versprechen. Fragt man dich nach der Zukunft, sag: Ich weiche nicht aus, mir ist das Jetzt wichtig.",
+      "q6a": "Du willst den Tag nicht im Streit beenden. Ist die andere Person noch nicht so weit, beruhigt dich schon ein fester Zeitpunkt zum Reden.",
+      "q6b": "Du willst keine Worte aus der Wut heraus hinterlassen. Zu sehen ist aber nur dein Schweigen, also sag, wann du darauf zurückkommst.",
+      "q7a": "Du sagst es, statt raten zu lassen. Mit einer Sache, für die du dankbar bist, klingt auch der vertraute Satz wieder neu.",
+      "q7b": "Du zeigst es, indem du reparierst und dich kümmerst. Das bleibt manchmal unbemerkt, also sag es ab und zu auch.",
+      "q8a": "Du bist ruhig, wenn Anrufe und Treffen einen ungefähren Rhythmus haben. Frag ab und zu, ob er noch für euch beide passt.",
+      "q8b": "Freie Zeit füreinander ist für dich auch Zuneigung. Damit Freiheit nicht wie Abstand wirkt, macht den nächsten Termin fest.",
+      "q9a": "Auch wenn du sehr verliebt bist, prüfst du erst die Gründe. Erzähl auch den Weg dorthin und nicht nur das Urteil, dann klingt es nicht kühl.",
+      "q9b": "Das Herz entscheidet, die Erklärung kommt später. Fragt jemand warum, reicht es, mit deinem Gefühl anzufangen.",
+      "q10a": "Du freust dich mehr auf das Gespräch nach dem Film als auf den Film. Du willst bis zum Ende hören, warum jemand so denkt.",
+      "q10b": "Du magst es, wenn ihr beide Anfänger seid. Nicht das Können, sondern dass ihr es probiert habt, wird zu eurer Geschichte.",
+      "q11a": "Auch mit Schmetterlingen im Bauch malst du dir den gemeinsamen Alltag aus. Sag, was du geben kannst, nicht nur, was du suchst, dann wirkt es nicht wie eine Prüfung.",
+      "q11b": "Du vertraust dem Gefühl beim Zusammensein mehr als jeder Liste. Überleg, welche kleine Tat es ausgelöst hat, dann wird die Wahl klarer.",
+      "q12a": "Weißt du, was als Nächstes kommt, kannst du ganz bei der anderen Person sein. Ein Plan B für den Tag, an dem alles schiefgeht, macht es noch leichter.",
+      "q12b": "Selbst vor einem geschlossenen Restaurant findest du einen anderen Weg. Wirkt die andere Person müde, such etwas aus, statt „egal“ zu sagen."
+    },
+    "odd": {
+      "S": "Sonst hast du Gespräch und Zukunft gewählt, nur diese Antwort ging ans Erleben im Jetzt.",
+      "N": "Sonst hast du gemeinsames Tun gewählt, nur diese Antwort ging an Gespräch oder Zukunft.",
+      "T": "Sonst bist du dem Gefühl gefolgt, nur hier waren Kopf oder Hände schneller.",
+      "F": "Sonst hast du abgewogen und gelöst, nur hier war das Gefühl schneller.",
+      "J": "Sonst hast du es offengelassen, nur diese Antwort wollte etwas Festes.",
+      "P": "Sonst hast du es festgelegt, nur diese Antwort ließ es offen.",
+      "tieEI": "Sie ging gegen deine Antwort zum ersten Date und brachte E und I auf 1 zu 1.",
+      "tieTF": "Sie ging gegen deine Antwort zur schweren Zeit und ist eine von zweien, die T und F auf 2 zu 2 brachten.",
+      "none": "Keine Antwort fiel aus dem Muster. Alle zwölf liegen auf derselben Seite wie deine vier Buchstaben."
+    },
+    "say": {
+      "aa": "Wenn mich etwas verletzt, möchte ich noch am selben Tag darüber reden. Komme ich gleich mit Lösungen, sag einfach: „Hör mir erst mal zu.“",
+      "ab": "Wenn mich etwas verletzt, möchte ich noch am selben Tag darüber reden. Nicht um zu streiten, ich will zuerst hören, wie es dir geht.",
+      "ba": "Wenn ich nach einem Streit still bin, bin ich nicht wütend, ich überlege, wie wir es lösen. Sobald ich klarer sehe, komme ich zu dir.",
+      "bb": "Nach einem Streit denke ich kurz allein nach. Wenn ich zurückkomme, frage ich zuerst, wie es dir ging, und nicht, wer recht hatte.",
+      "q7a": "„Ich liebe dich“ wirst du oft von mir hören, also verrat mir auch, was du gern hörst.",
+      "q7b": "An Tagen, an denen ich wenig sage, schau auf das, was ich für dich getan habe. Da steckt es drin."
+    },
+    "splitTitle": "Wie knapp jeder Buchstabe war",
+    "whyTitle": "Die Antworten hinter diesem Ergebnis",
+    "moreTitle": "Deine übrigen Antworten lesen",
+    "oddTitle": "Die Antwort, die aus dem Muster fiel",
+    "sayTitle": "Ein Satz für deinen Lieblingsmenschen",
+    "sayLead": "Ausgewählt nach drei Antworten: wie du streitest, wie du tröstest und wie du Liebe zeigst.",
+    "known": "Du hast nur die Buchstaben gewählt, daher gibt es keine Antworten zu lesen. Beantworte die 12 Fragen und sieh, wie knapp jeder Buchstabe war und was ihn entschieden hat.",
+    "knownCta": "Die 12 Fragen beantworten"
   }
 }

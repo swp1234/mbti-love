@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Test MBTI de estilo de amor | DopaBrain",
+    "title": "Test MBTI de amor - tu estilo y comparación con tu pareja | DopaBrain",
     "description": "12 elecciones cotidianas muestran cómo sueles dar amor. Después compara con las cuatro letras de tu pareja.",
     "skipLink": "Ir al contenido",
     "backHome": "Volver a DopaBrain"
@@ -139,7 +139,7 @@
       },
       "ST": {
         "name": "Ayuda constante",
-        "text": "Muestras amor arreglando lo que falla, llegando a tiempo y cumpliendo lo prometido."
+        "text": "Muestras amor arreglando lo que falla y cumpliendo lo prometido."
       },
       "NF": {
         "name": "Conversación profunda",
@@ -182,5 +182,105 @@
         "line": "Test de estilo de apego"
       }
     }
+  },
+  "reading": {
+    "core": {
+      "ESTJ": "Hablas primero, pones fecha y os ponéis en marcha. Cuando alguien te gusta, tiendes a convertirlo en algo útil que puedes hacer por esa persona.",
+      "ESTP": "Das el primer paso, pero dejas la agenda en blanco. Primero quedar y hacer algo; si surge un problema, lo resolvéis sobre la marcha.",
+      "ESFJ": "Hablas primero y preparas cosas para hacer en pareja. Te fijas en cómo se siente la otra persona y, aun así, te gusta que el plan quede claro.",
+      "ESFP": "Te acercas con una sonrisa y sigues el ánimo del día. Antes que el próximo plan, miras si ahora mismo lo estáis pasando bien.",
+      "ENTJ": "Abres la conversación y conviertes lo que habláis del futuro en un plan concreto. También en el amor estás a gusto cuando hay rumbo y motivos claros.",
+      "ENTP": "Hablas primero y sigues la charla salte adonde salte. Más que una ruta fija, te atrae darle la vuelta a una idea entre los dos.",
+      "ENFJ": "Abres la conversación y preguntas cómo se siente la otra persona. El rato para hablar a fondo lo reservas, no lo dejas a la suerte.",
+      "ENFP": "Das el primer paso y enseguida llegáis a lo personal. La cita no tiene guion: vas hacia donde conectáis ese día.",
+      "ISTJ": "Más que adelantarte, esperas a que te hablen. A cambio, cumples de forma muy concreta lo acordado: es un amor tranquilo.",
+      "ISTP": "Observas, esperas y actúas cuando hace falta. Probar cosas sobre la marcha te resulta más cómodo que un plan hecho de antemano.",
+      "ISFJ": "Quizá no des el primer paso, pero notas el ánimo de la otra persona y preparas algo para los dos. Tu cariño va dentro del plan.",
+      "ISFP": "Esperas a que se acerquen y te abres mientras hacéis algo codo con codo. Sigues lo que pide el día más que el horario.",
+      "INTJ": "Al principio esperas, pero cambia cuando la charla se vuelve profunda. Piensas el futuro con calma y te gusta dejarlo ordenado.",
+      "INTP": "Cuando alguien te habla, empiezan a salir tus ideas. No tienes prisa por fijar la fecha ni la conclusión: te gusta una charla larga que lo sopese todo.",
+      "INFJ": "Esperas en lugar de adelantarte, pero ya imaginas el lugar para hablar a fondo. Cuidas lo que se siente y prefieres que lo acordado esté claro.",
+      "INFP": "Esperas en silencio y sacas los temas profundos cuando notas conexión. La sinceridad del momento pesa más que las fechas o las formas."
+    },
+    "clarity": {
+      "clear": "Las cuatro letras recibieron respuestas de un solo lado. Doce respuestas cuentan lo mismo: es un resultado muy claro.",
+      "lean": "Ninguna letra quedó empatada, pero hay respuestas del otro lado. Las letras están decididas, con excepciones.",
+      "tieEI": "E e I empataron 1 a 1. Tu respuesta sobre la primera cita decidió la letra, así que tómate esta con margen.",
+      "tieTF": "T y F empataron 2 a 2. Lo que elegiste cuando tu pareja lo pasa mal decidió la letra, así que tómate esta con margen.",
+      "tieBoth": "Empataron E e I, y también T y F. Dos de tus cuatro letras se decidieron por una sola respuesta anterior: fue por muy poco."
+    },
+    "split": {
+      "E2": "En la primera cita y tras una discusión elegiste hablar. Abres la boca antes de que el silencio se alargue.",
+      "I2": "En la primera cita elegiste esperar y tras una discusión, pensar a solas. Las dos veces, el tiempo fue antes que las palabras.",
+      "E1": "Hablas primero al conocer a alguien, pero tras una discusión elegiste pensar a solas. No actúas igual con la ilusión que con el choque.",
+      "I1": "En la primera cita esperas, pero si hay conflicto quieres hablar enseguida. Tu calma no significa que dejes los problemas para luego.",
+      "S3": "La cita, lo más importante, lo que queréis hacer: siempre elegiste vivirlo ahora. Una S sin dudas.",
+      "S2": "Ganó el hacer cosas en pareja, con una respuesta para la charla o el futuro. Con una respuesta distinta, sería una N.",
+      "N3": "Las tres veces elegiste la conversación profunda y el futuro. Se te queda más lo que hablasteis que lo que hicisteis.",
+      "N2": "Ganaron la charla y el futuro, con una respuesta para la alegría de ahora o una experiencia. Con una respuesta distinta, sería una S.",
+      "T4": "Consolar, mostrar amor, decidir, elegir pareja: las cuatro veces fuiste a resolver, razonar o actuar. Una T firme.",
+      "T3": "Tres de cuatro respuestas fueron de resolver, razonar o actuar. La otra siguió el sentimiento, así que decir que siempre razonas no sería justo.",
+      "T2": "Dos respuestas salieron de la cabeza y dos del corazón. Es una T solo porque, cuando tu pareja lo pasa mal, elegiste antes la solución.",
+      "F4": "Consolar, mostrar amor, decidir, elegir pareja: las cuatro veces fuiste con el sentimiento. Una F firme.",
+      "F3": "Tres de cuatro respuestas siguieron el sentimiento. La otra razonó o actuó, así que no te mueves solo por emoción.",
+      "F2": "Dos respuestas salieron del corazón y dos de la cabeza. Es una F solo porque, cuando tu pareja lo pasa mal, elegiste antes la empatía.",
+      "J3": "Preparar la cita, moverte en ella, la forma de la relación: las tres veces preferiste que estuviera definido.",
+      "J2": "Ganó lo definido, pero una de tres respuestas dejó espacio. Una J con un rincón donde cambiar de plan no molesta.",
+      "P3": "Preparar la cita, moverte en ella, la forma de la relación: las tres veces preferiste dejarlo abierto.",
+      "P2": "Ganó lo abierto, pero una de tres respuestas pidió algo fijo. Una P con una cosa que sí quieres dejar clara."
+    },
+    "answer": {
+      "q1a": "No dejas que el silencio incómodo se instale. La otra persona se relaja, aunque por cuidar el ambiente puede que tu historia se quede fuera.",
+      "q1b": "Miras primero el ritmo de la otra persona. Una sonrisa o una pregunta corta deja claro que esperar no es falta de interés.",
+      "q2a": "Confías en lo que surge al veros más que en una ruta hecha. Si la otra persona necesita prepararse, fija al menos la hora.",
+      "q2b": "Para ti la cita empieza antes de veros. Buscar y reservar también es cariño, así que puedes contar cuánto lo pensaste.",
+      "q3a": "Cuando ves a alguien mal, buscas cómo aliviarlo. Si antes preguntas «¿te ayudo o te escucho?», ese cariño llega mejor.",
+      "q3b": "Te sientas junto a la persona antes de mirar el problema. Las soluciones pueden esperar a que recupere el aliento.",
+      "q4a": "Elegiste la cita que se recuerda por lo que se dijo, no por el sitio. Hay días en que basta una mesa tranquila.",
+      "q4b": "Elegiste moveros codo con codo antes que sentaros frente a frente. Perderos y reíros dura más para ti que un discurso largo.",
+      "q5a": "Además de disfrutar del presente, quieres saber si miráis hacia el mismo lado. Hablar del futuro indica que ves esto a largo plazo.",
+      "q5b": "Miras si hoy os habéis reído, no las promesas lejanas. Si te preguntan por el futuro, di que no lo evitas: valoras el ahora.",
+      "q6a": "No quieres acabar el día con mal ambiente. Si la otra persona aún no puede hablar, acordar cuándo ya te da calma.",
+      "q6b": "Prefieres no dejar palabras dichas en caliente. Pero la otra persona solo ve silencio: dile cuándo volverás a hablarlo.",
+      "q7a": "Lo dices en lugar de dejar que lo adivinen. Añade algo que agradeces y hasta una frase habitual sonará nueva.",
+      "q7b": "Lo demuestras arreglando y cuidando cosas. A veces pasa desapercibido, así que ponlo también en palabras de vez en cuando.",
+      "q8a": "Te da calma que haya un ritmo para llamaros y veros. Pregunta de vez en cuando si ese ritmo sigue siendo cómodo para los dos.",
+      "q8b": "Para ti, dejaros tiempo libre también es cariño. Para que la libertad no parezca distancia, deja fijada la próxima cita.",
+      "q9a": "Aunque alguien te guste mucho, revisas los motivos antes de moverte. Cuenta también cómo lo pensaste y no sonará frío.",
+      "q9b": "Decide el corazón y la explicación llega después. Si te preguntan por qué, basta con empezar por lo que sentiste.",
+      "q10a": "Esperas la charla de después más que la película. Quieres escuchar hasta el final por qué la otra persona piensa así.",
+      "q10b": "Te gusta que los dos seáis principiantes. No hacerlo bien, sino haberlo probado, se vuelve una historia solo vuestra.",
+      "q11a": "Incluso con mariposas, imaginas cómo sería la vida en común. Di lo que puedes dar además de lo que buscas y no parecerá una entrevista.",
+      "q11b": "Confías en cómo te sientes al estar juntos más que en una lista. Recuerda qué gesto te hizo sentir así y la elección será más clara.",
+      "q12a": "Saber qué viene después te deja centrarte en la persona. Un plan B para el día en que todo falle lo hace aún más fácil.",
+      "q12b": "Buscas otro camino incluso ante un restaurante cerrado. Si la otra persona parece cansada, elige un sitio en vez de decir «me da igual»."
+    },
+    "odd": {
+      "S": "Venías eligiendo la charla y el futuro; solo esta respuesta fue por vivirlo ahora.",
+      "N": "Venías eligiendo hacer cosas en pareja; solo esta respuesta fue por la charla o el futuro.",
+      "T": "Venías siguiendo el sentimiento; solo aquí se adelantaron la cabeza o las manos.",
+      "F": "Venías razonando y resolviendo; solo aquí se adelantó el sentimiento.",
+      "J": "Venías dejándolo abierto; solo esta respuesta pidió algo definido.",
+      "P": "Venías dejándolo definido; solo esta respuesta lo dejó abierto.",
+      "tieEI": "Fue contraria a la de la primera cita y dejó E e I en empate, 1 a 1.",
+      "tieTF": "Fue contraria a la de cuando tu pareja lo pasa mal, y es una de las dos que dejaron T y F en empate, 2 a 2.",
+      "none": "Ninguna respuesta se salió de la línea. Las doce están del mismo lado que tus cuatro letras."
+    },
+    "say": {
+      "aa": "Si algo me duele, quiero hablarlo ese mismo día. Si empiezo por las soluciones, dime «ahora solo escúchame».",
+      "ab": "Si algo me duele, quiero hablarlo ese mismo día. No es para discutir, es que quiero oír primero cómo te sientes.",
+      "ba": "Si me quedo en silencio tras una discusión, no es enfado: estoy pensando cómo arreglarlo. Cuando lo tenga claro, iré yo a hablar contigo.",
+      "bb": "Tras una discusión voy a pensar un rato a solas. Al volver, antes de ver quién tenía razón, te preguntaré cómo te sentiste.",
+      "q7a": "Voy a decirte «te quiero» muchas veces, así que cuéntame qué te gusta oír a ti.",
+      "q7b": "Los días que hable poco, mira lo que hice por ti. Ahí está lo que siento."
+    },
+    "splitTitle": "Cuánto a cuánto quedó cada letra",
+    "whyTitle": "Las respuestas que dieron este resultado",
+    "moreTitle": "Leer el resto de tus respuestas",
+    "oddTitle": "La respuesta que se salió de la línea",
+    "sayTitle": "Algo para decirle a tu pareja",
+    "sayLead": "Sale de tres respuestas: cómo discutes, cómo consuelas y cómo muestras amor.",
+    "known": "Elegiste solo las letras, así que no hay respuestas que leer. Responde a las 12 preguntas para ver cuánto a cuánto quedó cada letra y qué la decidió.",
+    "knownCta": "Responder a las 12 preguntas"
   }
 }

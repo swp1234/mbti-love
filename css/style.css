@@ -47,3 +47,21 @@
 .letter-code strong{white-space:nowrap}
 .related strong{hyphens:auto;overflow-wrap:anywhere}
 .link-button{text-align:center}
+
+.core-reading p{margin:.6rem 0 0}
+#core-text{font-size:1.08rem}
+.card .sub{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--t-line)}
+.count{display:block;font-weight:700;color:var(--t-accent-ink-strong);font-variant-numeric:tabular-nums}
+.answer{padding:.9rem 0}
+.answer+.answer{border-top:1px solid var(--t-line)}
+.answer p{margin:.35rem 0 0}
+.answer .answer-scene{margin:0;color:var(--t-muted);font-size:.95rem}
+.answer-pick{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start}
+.answer-pick b{min-width:1.7rem;border-radius:var(--t-radius-btn);background:var(--t-tint);color:var(--t-accent-ink-strong);text-align:center}
+.answer-pick strong{color:var(--t-ink);overflow-wrap:anywhere}
+.answer .answer-note{color:var(--t-accent-ink);font-weight:700}
+.more{margin-top:.6rem;border-top:1px solid var(--t-line)}
+.more summary{min-height:48px;padding:.8rem 0;color:var(--t-accent-ink-strong);font-weight:700;cursor:pointer}
+.say{margin:.6rem 0 .8rem;padding:.9rem 1rem;border-radius:var(--t-radius-btn);background:var(--t-raised)}
+.say p{margin:0;color:var(--t-ink);font-weight:600}
+.say p+p{margin-top:.5rem}
