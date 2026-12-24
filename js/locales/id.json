@@ -7,61 +7,61 @@
   },
   "intro": {
     "eyebrow": "Refleksi 12 pilihan",
-    "title": "Bagaimana Anda cenderung terhubung?",
-    "sub": "Pilih yang paling mendekati diri Anda dalam situasi hubungan sehari-hari. Tidak ada jawaban benar.",
+    "title": "Bagaimana kamu cenderung menjalin hubungan?",
+    "sub": "Pilih yang paling mendekati dirimu dalam situasi hubungan sehari-hari. Tidak ada jawaban yang benar atau salah.",
     "boundaryTitle": "Gambaran preferensi, bukan kecocokan",
-    "boundary": "Aktivitas buatan penulis ini bukan penilaian MBTI® resmi. Tidak dapat memprediksi keberhasilan hubungan atau niat orang lain.",
+    "boundary": "Aktivitas buatan kami ini bukan penilaian MBTI® resmi. Aktivitas ini tidak dapat memprediksi keberhasilan hubungan atau niat orang lain.",
     "start": "Mulai tes",
     "meta": "Sekitar 2 menit · 12 pilihan",
     "methodTitle": "Cara empat huruf dipilih",
-    "method": "Setiap jawaban menambah satu poin pada satu huruf di sumbu yang ditampilkan. Huruf tertinggi dipakai; jika seri, jawaban pertama pada sumbu itu digunakan."
+    "method": "Setiap jawaban menambah satu poin pada satu huruf di sumbu yang ditampilkan. Huruf tertinggi dipakai; jika seri, jawaban pertamamu pada sumbu itu digunakan."
   },
   "question": {
     "choose": "Pilih satu"
   },
   "questions": {
-    "q1": "Di kencan pertama, saya...",
+    "q1": "Di kencan pertama, aku...",
     "q1a": "Memulai percakapan dan membangun suasana 😄",
-    "q1b": "Menunggu mereka bicara duluan 😊",
+    "q1b": "Menunggu dia bicara duluan 😊",
     "q2": "Saat merencanakan kencan dengan pasangan...",
     "q2a": "Memutuskan secara spontan 🎲",
     "q2b": "Merencanakan dan mempersiapkan sebelumnya 📋",
-    "q3": "Saat pasangan sedang sulit, saya...",
+    "q3": "Saat pasangan sedang sulit, aku...",
     "q3a": "Menawarkan solusi logis 🧠",
     "q3b": "Berempati dan menghibur perasaannya dulu 💕",
-    "q4": "Kencan ideal saya adalah...",
+    "q4": "Kencan idealku adalah...",
     "q4a": "Percakapan mendalam bersama 💬",
     "q4b": "Melakukan aktivitas seru bersama 🏃",
-    "q5": "Hal terpenting dalam hubungan...",
+    "q5": "Hal terpenting dalam hubungan adalah...",
     "q5a": "Berbagi visi masa depan dan nilai 🔮",
-    "q5b": "Kebahagiaan dan kegembiraan saat ini 🌈",
-    "q6": "Saat terjadi konflik, saya...",
+    "q5b": "Kebahagiaan dan keceriaan saat ini 🌈",
+    "q6": "Saat terjadi konflik, aku...",
     "q6a": "Langsung mencoba membicarakannya 🗣️",
     "q6b": "Berpikir sendiri dulu, baru bicara 🤔",
-    "q7": "Cara saya mengungkapkan cinta...",
+    "q7": "Caraku mengungkapkan cinta...",
     "q7a": "Sering bilang \"aku cinta kamu\" 💖",
-    "q7b": "Membuktikan dengan tindakan diam-diam 🛠️",
-    "q8": "Dalam hubungan, saya lebih suka...",
-    "q8a": "Hubungan yang stabil dan terstruktur 🏠",
+    "q7b": "Diam-diam membuktikannya lewat tindakan 🛠️",
+    "q8": "Dalam hubungan, aku lebih suka...",
+    "q8a": "Hubungan yang stabil dan teratur 🏠",
     "q8b": "Hubungan yang bebas dan fleksibel 🦋",
-    "q9": "Cara saya mengambil keputusan dalam cinta...",
-    "q9a": "Penilaian logis dan analisis 📊",
+    "q9": "Caraku mengambil keputusan dalam cinta...",
+    "q9a": "Menimbang dan memutuskan secara logis 📊",
     "q9b": "Mengikuti emosi dan intuisi ✨",
-    "q10": "Aktivitas yang ingin dilakukan bersama pasangan...",
+    "q10": "Aktivitas yang ingin kulakukan bersama pasangan...",
     "q10a": "Percakapan mendalam tentang topik penting 📚",
     "q10b": "Mencoba hal baru bersama 🎨",
-    "q11": "Kriteria saya memilih pasangan...",
-    "q11a": "Menganalisis kondisi dan prospek masa depan 🔍",
+    "q11": "Caraku memilih pasangan...",
+    "q11a": "Menimbang kondisi dan prospek masa depan 🔍",
     "q11b": "Memutuskan berdasarkan perasaan dan emosi 💓",
-    "q12": "Gaya kencan saya...",
+    "q12": "Gaya kencanku...",
     "q12a": "Lebih nyaman mengikuti rencana 📅",
     "q12b": "Mengikuti alur situasi 🌊"
   },
   "result": {
-    "eyebrow": "Gambaran jawaban Anda",
-    "summary": "Huruf ini hanya singkatan dari pilihan Anda hari ini.",
-    "boundaryTitle": "Gunakan label dengan ringan",
-    "boundary": "Ini tidak menetapkan kepribadian atau kecocokan. Preferensi dapat berubah menurut orang dan situasi.",
+    "eyebrow": "Gambaran jawabanmu",
+    "summary": "Huruf-huruf ini hanya singkatan dari pilihanmu hari ini.",
+    "boundaryTitle": "Jangan terlalu serius dengan labelnya",
+    "boundary": "Ini tidak menetapkan kepribadian atau kecocokan. Preferensi dapat berubah tergantung orang dan situasi.",
     "nextAction": "Bawa ke percakapan nyata",
     "relatedTitle": "Dua refleksi terkait"
   },
@@ -70,41 +70,41 @@
     "retry": "Coba lagi"
   },
   "related": {
-    "attachmentStyle": "Refleksi keterikatan",
+    "attachmentStyle": "Refleksi gaya kelekatan",
     "loveLanguage": "Refleksi bahasa cinta"
   },
   "axis": {
     "E": {
       "title": "Energi ke luar",
-      "body": "Anda lebih banyak memilih berbicara atau bertindak untuk memproses."
+      "body": "Kamu lebih sering memilih jawaban yang mengurai sesuatu dengan bicara atau bertindak."
     },
     "I": {
       "title": "Energi ke dalam",
-      "body": "Anda lebih banyak memilih berhenti dan memproses sendiri."
+      "body": "Kamu lebih sering memilih jawaban yang berhenti sejenak dan berpikir sendiri."
     },
     "S": {
       "title": "Petunjuk konkret",
-      "body": "Anda lebih banyak memilih detail saat ini dan sinyal langsung."
+      "body": "Kamu lebih sering memilih jawaban yang dekat dengan detail saat ini dan tanda yang langsung terlihat."
     },
     "N": {
       "title": "Kemungkinan",
-      "body": "Anda lebih banyak memilih pola dan kemungkinan."
+      "body": "Kamu lebih sering memilih jawaban yang dekat dengan pola dan kemungkinan ke depan."
     },
     "T": {
       "title": "Alasan dahulu",
-      "body": "Anda lebih banyak memilih logika atau pemecahan masalah."
+      "body": "Kamu lebih sering memilih jawaban yang mulai dari logika atau pemecahan masalah."
     },
     "F": {
       "title": "Nilai dahulu",
-      "body": "Anda lebih banyak memilih perasaan atau nilai hubungan."
+      "body": "Kamu lebih sering memilih jawaban yang mendahulukan perasaan atau nilai hubungan."
     },
     "J": {
       "title": "Struktur",
-      "body": "Anda lebih banyak memilih rencana, kejelasan, atau penutupan."
+      "body": "Kamu lebih sering memilih jawaban yang menyukai rencana, kejelasan, atau kepastian."
     },
     "P": {
       "title": "Fleksibilitas",
-      "body": "Anda lebih banyak memilih ruang untuk menyesuaikan diri."
+      "body": "Kamu lebih sering memilih jawaban yang memberi ruang untuk menyesuaikan diri."
     }
   },
   "share": {
@@ -151,7 +151,7 @@
       }
     },
     "letter": {
-      "E": "Kamu mengucapkan cinta dengan kata-kata. Diamnya dia bisa terasa lebih lama dari sebenarnya.",
+      "E": "Kamu mengucapkan cinta dengan kata-kata. Diamnya pasangan bisa terasa lebih lama dari sebenarnya.",
       "I": "Kamu butuh waktu sendiri untuk mengenali perasaanmu. Pesan singkat “aku pikir dulu” membuatnya tenang.",
       "S": "Kamu memperhatikan tindakan. Janji yang ditepati lebih berarti daripada kata-kata besar.",
       "N": "Kamu mencari makna. Kamu suka membicarakan ke mana kalian menuju.",

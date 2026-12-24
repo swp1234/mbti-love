@@ -7,14 +7,14 @@
   },
   "intro": {
     "eyebrow": "12 seçimli değerlendirme",
-    "title": "Nasıl bağ kurma eğilimindesiniz?",
-    "sub": "Gündelik ilişki durumlarında size daha yakın olanı seçin. Doğru cevap yoktur.",
+    "title": "Nasıl bağ kurma eğilimindesin?",
+    "sub": "Gündelik ilişki durumlarında sana daha yakın olanı seç. Doğru cevap yoktur.",
     "boundaryTitle": "Uyum değil, tercih özeti",
-    "boundary": "Bu yazar yapımı etkinlik resmî bir MBTI® değerlendirmesi değildir. İlişki başarısını veya başkasının niyetini öngöremez.",
+    "boundary": "Kendi hazırladığımız bu etkinlik resmî bir MBTI® değerlendirmesi değildir. İlişkinin başarısını veya karşındakinin niyetini öngöremez.",
     "start": "Teste başla",
     "meta": "Yaklaşık 2 dakika · 12 seçim",
     "methodTitle": "Dört harf nasıl seçilir",
-    "method": "Her cevap gösterilen eksendeki bir harfe bir puan ekler. Yüksek olan gösterilir; eşitlikte o eksendeki ilk cevabınız kullanılır."
+    "method": "Her cevap, gösterilen eksendeki bir harfe bir puan ekler. Puanı yüksek olan harf gösterilir; eşitlikte o eksende verdiğin ilk cevap kullanılır."
   },
   "question": {
     "choose": "Birini seçin"
@@ -22,7 +22,7 @@
   "questions": {
     "q1": "İlk buluşmada ben...",
     "q1a": "Konuşmayı başlatır ve ortamı canlandırırım 😄",
-    "q1b": "Onların benimle konuşmasını beklerim 😊",
+    "q1b": "Karşımdakinin söze girmesini beklerim 😊",
     "q2": "Partnerimle buluşma planlarken...",
     "q2a": "Anlık karar veririm 🎲",
     "q2b": "Önceden plan yapar, hazırlanırım 📋",
@@ -30,37 +30,37 @@
     "q3a": "Mantıklı çözümler sunarım 🧠",
     "q3b": "Önce empati kurar, duygularını rahatlatırım 💕",
     "q4": "İdeal buluşmam...",
-    "q4a": "Birlikte derin sohbetler 💬",
-    "q4b": "Birlikte eğlenceli aktiviteler 🏃",
+    "q4a": "Birlikte derin sohbet etmek 💬",
+    "q4b": "Birlikte eğlenceli bir şeyler yapmak 🏃",
     "q5": "Bir ilişkide en önemli şey...",
-    "q5a": "Gelecek vizyonunu ve değerleri paylaşma 🔮",
+    "q5a": "Geleceğe bakışımızı ve değerlerimizi paylaşmak 🔮",
     "q5b": "Şu anki mutluluk ve neşe 🌈",
-    "q6": "Çatışma olduğunda ben...",
+    "q6": "Aramızda çatışma çıkınca ben...",
     "q6a": "Hemen konuşmaya çalışırım 🗣️",
-    "q6b": "Önce tek başıma düşünür sonra konuşurum 🤔",
-    "q7": "Partnere aşkı ifade etme şeklim...",
+    "q6b": "Önce tek başıma düşünür, sonra konuşurum 🤔",
+    "q7": "Partnerime sevgimi gösterme şeklim...",
     "q7a": "Sık sık \"seni seviyorum\" derim 💖",
-    "q7b": "Sessizce eylemlerle kanıtlarım 🛠️",
+    "q7b": "Sessizce, davranışlarımla gösteririm 🛠️",
     "q8": "Bir ilişkide ben...",
-    "q8a": "İstikrarlı ve yapılandırılmış ilişkiyi tercih ederim 🏠",
-    "q8b": "Özgür ve esnek ilişkiyi tercih ederim 🦋",
+    "q8a": "Düzenli ve istikrarlı bir ilişkiyi tercih ederim 🏠",
+    "q8b": "Özgür ve esnek bir ilişkiyi tercih ederim 🦋",
     "q9": "Aşkta karar verme tarzım...",
-    "q9a": "Mantıksal yargı ve analiz 📊",
-    "q9b": "Duyguları ve sezgileri takip ederim ✨",
-    "q10": "Partnerimle yapmak istediğim aktiviteler...",
+    "q9a": "Mantıkla tartıp karar veririm 📊",
+    "q9b": "Duygularıma ve sezgilerime uyarım ✨",
+    "q10": "Partnerimle yapmak istediğim şey...",
     "q10a": "Önemli konularda derin sohbetler 📚",
     "q10b": "Birlikte yeni şeyler deneyimlemek 🎨",
-    "q11": "Partner seçme kriterlerim...",
-    "q11a": "Koşulları ve gelecek beklentilerini analiz ederim 🔍",
+    "q11": "Partnerimi neye göre seçerim...",
+    "q11a": "Koşulları ve geleceği tartarak karar veririm 🔍",
     "q11b": "Duygulara ve hislere göre karar veririm 💓",
     "q12": "Buluşma tarzım...",
     "q12a": "Plana göre hareket etmeyi tercih ederim 📅",
     "q12b": "Anın akışına uyarım 🌊"
   },
   "result": {
-    "eyebrow": "Cevap özetiniz",
-    "summary": "Bu harfler bugünkü seçimlerinizin kısa gösterimidir.",
-    "boundaryTitle": "Etiketi hafif tutun",
+    "eyebrow": "Cevaplarının özeti",
+    "summary": "Bu harfler bugünkü seçimlerinin kısa gösterimidir.",
+    "boundaryTitle": "Etiketi fazla ciddiye alma",
     "boundary": "Kişiliği veya uyumu belirlemez. Tercihler kişiye ve duruma göre değişebilir.",
     "nextAction": "Gerçek bir sohbete dönüştür",
     "relatedTitle": "İlgili iki değerlendirme"
@@ -76,35 +76,35 @@
   "axis": {
     "E": {
       "title": "Dışa dönük enerji",
-      "body": "Konuşarak veya harekete geçerek işleme yanıtlarını daha çok seçtiniz."
+      "body": "Konuşarak veya harekete geçerek çözen cevapları daha çok seçtin."
     },
     "I": {
       "title": "İçsel enerji",
-      "body": "Durup içten değerlendirme yanıtlarını daha çok seçtiniz."
+      "body": "Durup kendi içinde düşünen cevapları daha çok seçtin."
     },
     "S": {
       "title": "Somut ipuçları",
-      "body": "Güncel ayrıntı ve doğrudan işaret yanıtlarını daha çok seçtiniz."
+      "body": "O anki ayrıntılara ve doğrudan işaretlere yakın cevapları daha çok seçtin."
     },
     "N": {
       "title": "Olasılıklar",
-      "body": "Örüntü ve olasılık yanıtlarını daha çok seçtiniz."
+      "body": "Örüntülere ve ileride olabileceklere yakın cevapları daha çok seçtin."
     },
     "T": {
       "title": "Önce gerekçe",
-      "body": "Mantık veya sorun çözmeyle başlayan yanıtları daha çok seçtiniz."
+      "body": "Mantıkla veya sorun çözerek başlayan cevapları daha çok seçtin."
     },
     "F": {
       "title": "Önce değerler",
-      "body": "Duygu veya ilişki değerleriyle başlayan yanıtları daha çok seçtiniz."
+      "body": "Duygudan veya ilişkiye verilen değerden başlayan cevapları daha çok seçtin."
     },
     "J": {
       "title": "Yapı",
-      "body": "Plan, netlik veya kapanışı tercih eden yanıtları daha çok seçtiniz."
+      "body": "Plan, netlik veya sonuca bağlama isteyen cevapları daha çok seçtin."
     },
     "P": {
       "title": "Esneklik",
-      "body": "Uyum ve açıklık payı bırakan yanıtları daha çok seçtiniz."
+      "body": "Uyum sağlamaya ve açık seçeneklere yer bırakan cevapları daha çok seçtin."
     }
   },
   "share": {
@@ -124,7 +124,7 @@
     "show": "Aşk tarzımı göster",
     "back": "Önceki soru",
     "letters": "Dört harfin",
-    "how": "Aşkta nasıl görünür",
+    "how": "Aşkta nasıl görünür?",
     "pair": "Partnerinle karşılaştır",
     "lead": "Onun dört harfini seç. Seçtiklerin bu sayfadan çıkmaz.",
     "score": "4 harften {n} tanesi ortak",
@@ -193,7 +193,7 @@
       "ENTP": "Sözü ilk sen açar, konu nereye sıçrarsa peşinden gidersin. Belli bir rota yerine bir fikri birlikte evirip çevirmek seni çeker.",
       "ENFJ": "Sohbeti sen açar, karşındakinin ne hissettiğini sorarsın. Derin bir konuşmanın zamanını şansa bırakmaz, önceden ayırırsın.",
       "ENFP": "İlk adımı atar, çabucak içten konulara gelirsin. Buluşmanın senaryosu yoktur; o gün nerede anlaşıyorsanız oraya gidersin.",
-      "ISTJ": "Öne çıkmak yerine karşındakinin söze girmesini beklersin. Buna karşılık verdiğin sözü ve yapacağım dediğin işi somut biçimde yerine getirirsin.",
+      "ISTJ": "Öne çıkmak yerine karşındakinin söze girmesini beklersin. Buna karşılık verdiğin sözü ve yapacağını söylediğin işi eksiksiz yerine getirirsin.",
       "ISTP": "İzler, bekler, gerektiğinde harekete geçersin. Önceden yapılmış bir plandansa o an birlikte denemek sana daha rahat gelir.",
       "ISFJ": "İlk adımı atmasan da ruh hâlini fark eder, birlikte yapacağınız bir şey hazırlarsın. İlgin planın içinde saklıdır.",
       "ISFP": "Karşındakinin yaklaşmasını bekler, yan yana bir şey yaparken açılırsın. Programdan çok o günün hissine uyarsın.",

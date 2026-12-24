@@ -28,7 +28,7 @@
     "q2b": "Je planifie et prépare à l'avance 📋",
     "q3": "Quand mon partenaire traverse un moment difficile...",
     "q3a": "Je propose des solutions logiques 🧠",
-    "q3b": "D'abord je compatis et console ses sentiments 💕",
+    "q3b": "Je compatis et je console d'abord 💕",
     "q4": "Mon rendez-vous idéal est...",
     "q4a": "Avoir des conversations profondes ensemble 💬",
     "q4b": "Faire des activités amusantes ensemble 🏃",
@@ -37,10 +37,10 @@
     "q5b": "Le bonheur et la joie du moment présent 🌈",
     "q6": "En cas de conflit, je...",
     "q6a": "Essaie d'en parler tout de suite 🗣️",
-    "q6b": "Réfléchis seul d'abord, puis en parle 🤔",
+    "q6b": "Réfléchis d'abord de mon côté, puis en parle 🤔",
     "q7": "Comment j'exprime l'amour à mon partenaire...",
-    "q7a": "Dis souvent \"je t'aime\" 💖",
-    "q7b": "Le prouve silencieusement par les actes 🛠️",
+    "q7a": "Je dis souvent \"je t'aime\" 💖",
+    "q7b": "Je le montre en silence, par des actes 🛠️",
     "q8": "Dans une relation, je préfère...",
     "q8a": "Une relation stable et structurée 🏠",
     "q8b": "Une relation libre et flexible 🦋",
@@ -80,7 +80,7 @@
     },
     "I": {
       "title": "Énergie intérieure",
-      "body": "Vous avez davantage choisi de faire une pause ou de réfléchir seul."
+      "body": "Vous avez davantage choisi de faire une pause ou de réfléchir de votre côté."
     },
     "S": {
       "title": "Indices concrets",
@@ -157,8 +157,8 @@
       "N": "Vous cherchez le sens. Vous aimez parler de là où vous allez ensemble.",
       "T": "En cas de dispute, vous cherchez d’abord la solution. Demandez si l’autre veut un conseil ou du réconfort.",
       "F": "En cas de dispute, vous cherchez d’abord l’émotion. Dites aussi clairement ce que vous voulez changer.",
-      "J": "Vous vous sentez aimé quand un rendez-vous est prévu et tenu. Les changements de dernière minute vous fatiguent.",
-      "P": "Vous vous sentez aimé quand il reste de la place pour la surprise. Un agenda plein peut vous serrer."
+      "J": "Un rendez-vous prévu et tenu, pour vous, c’est une preuve d’amour. Les changements de dernière minute vous fatiguent.",
+      "P": "Vous sentez l’amour quand il reste de la place pour la surprise. Un agenda plein peut vous serrer."
     },
     "same": {
       "EI": "Vous avez besoin de parler et de calme à parts semblables.",
@@ -168,14 +168,14 @@
     },
     "differ": {
       "EI": "L’un veut parler tout de suite, l’autre a besoin d’une pause. Convenez du moment où vous reprendrez.",
-      "SN": "L’un regarde les actes, l’autre les mots et le sens. Dites chacun une chose qui vous a fait vous sentir aimé cette semaine.",
+      "SN": "L’un regarde les actes, l’autre les mots et le sens. Dites chacun une chose qui vous a fait sentir l’amour de l’autre cette semaine.",
       "TF": "L’un propose une solution, l’autre veut du réconfort. Demandez d’abord : « conseil ou câlin ? »",
       "JP": "L’un veut un plan, l’autre de la liberté. Fixez le jour ensemble et laissez le reste ouvert."
     },
     "tests": {
       "city": {
         "name": "Test Ville MBTI",
-        "line": "Quelle ville correspond à votre MBTI?"
+        "line": "Quelle ville correspond à votre MBTI ?"
       },
       "attachment": {
         "name": "Style d'Attachement",
